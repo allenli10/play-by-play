@@ -1,9 +1,806 @@
 {
   "team": "Toronto Raptors",
   "team_abbreviation": "TOR",
-  "collected_at": "2026-12-08T00:20:11.275942+00:00",
-  "game_count": 1,
+  "collected_at": "2026-12-08T22:13:39.731908+00:00",
+  "game_count": 2,
   "games": [
+    {
+      "game_id": "401937104",
+      "date": "2026-12-08T00:30Z",
+      "name": "Charlotte Hornets at Toronto Raptors",
+      "short_name": "CHA @ TOR",
+      "status": "completed",
+      "play_count": 541,
+      "source": "ESPN",
+      "file": "data/raw/espn/401937104.json",
+      "competitors": [
+        {
+          "id": "28",
+          "uid": "s:40~l:46~t:28",
+          "type": "team",
+          "order": 0,
+          "homeAway": "home",
+          "winner": true,
+          "team": {
+            "id": "28",
+            "uid": "s:40~l:46~t:28",
+            "location": "Toronto",
+            "name": "Raptors",
+            "abbreviation": "TOR",
+            "displayName": "Toronto Raptors",
+            "shortDisplayName": "Raptors",
+            "color": "d91244",
+            "alternateColor": "000000",
+            "isActive": true,
+            "venue": {
+              "id": "1838"
+            },
+            "links": [
+              {
+                "rel": [
+                  "clubhouse",
+                  "desktop",
+                  "team"
+                ],
+                "href": "https://www.espn.com/nba/team/_/name/tor/toronto-raptors",
+                "text": "Clubhouse",
+                "isExternal": false,
+                "isPremium": false
+              },
+              {
+                "rel": [
+                  "roster",
+                  "desktop",
+                  "team"
+                ],
+                "href": "https://www.espn.com/nba/team/roster/_/name/tor/toronto-raptors",
+                "text": "Roster",
+                "isExternal": false,
+                "isPremium": false
+              },
+              {
+                "rel": [
+                  "roster",
+                  "sportscenter",
+                  "app",
+                  "team"
+                ],
+                "href": "sportscenter://x-callback-url/showClubhouse?uid=s:40~l:46~t:28&section=roster",
+                "text": "Roster",
+                "isExternal": false,
+                "isPremium": false
+              },
+              {
+                "rel": [
+                  "stats",
+                  "desktop",
+                  "team"
+                ],
+                "href": "https://www.espn.com/nba/team/stats/_/name/tor/toronto-raptors",
+                "text": "Statistics",
+                "isExternal": false,
+                "isPremium": false
+              },
+              {
+                "rel": [
+                  "stats",
+                  "sportscenter",
+                  "app",
+                  "team"
+                ],
+                "href": "sportscenter://x-callback-url/showClubhouse?uid=s:40~l:46~t:28&section=stats",
+                "text": "Statistics",
+                "isExternal": false,
+                "isPremium": false
+              },
+              {
+                "rel": [
+                  "schedule",
+                  "desktop",
+                  "team"
+                ],
+                "href": "https://www.espn.com/nba/team/schedule/_/name/tor",
+                "text": "Schedule",
+                "isExternal": false,
+                "isPremium": false
+              },
+              {
+                "rel": [
+                  "schedule",
+                  "sportscenter",
+                  "app",
+                  "team"
+                ],
+                "href": "sportscenter://x-callback-url/showClubhouse?uid=s:40~l:46~t:28&section=scores",
+                "text": "Schedule",
+                "isExternal": false,
+                "isPremium": false
+              }
+            ],
+            "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/tor.png",
+            "logoDark": "https://a.espncdn.com/i/teamlogos/nba/500-dark/scoreboard/tor.png"
+          },
+          "score": "117",
+          "linescores": [
+            {
+              "value": 26.0,
+              "displayValue": "26",
+              "period": 1
+            },
+            {
+              "value": 35.0,
+              "displayValue": "35",
+              "period": 2
+            },
+            {
+              "value": 22.0,
+              "displayValue": "22",
+              "period": 3
+            },
+            {
+              "value": 34.0,
+              "displayValue": "34",
+              "period": 4
+            }
+          ],
+          "statistics": [
+            {
+              "name": "rebounds",
+              "abbreviation": "REB",
+              "displayValue": "42"
+            },
+            {
+              "name": "avgRebounds",
+              "abbreviation": "REB",
+              "displayValue": "42.0"
+            },
+            {
+              "name": "assists",
+              "abbreviation": "AST",
+              "displayValue": "33"
+            },
+            {
+              "name": "fieldGoalsAttempted",
+              "abbreviation": "FGA",
+              "displayValue": "87"
+            },
+            {
+              "name": "fieldGoalsMade",
+              "abbreviation": "FGM",
+              "displayValue": "45"
+            },
+            {
+              "name": "fieldGoalPct",
+              "abbreviation": "FG%",
+              "displayValue": "51.7"
+            },
+            {
+              "name": "freeThrowPct",
+              "abbreviation": "FT%",
+              "displayValue": "74.1"
+            },
+            {
+              "name": "freeThrowsAttempted",
+              "abbreviation": "FTA",
+              "displayValue": "27"
+            },
+            {
+              "name": "freeThrowsMade",
+              "abbreviation": "FTM",
+              "displayValue": "20"
+            },
+            {
+              "name": "points",
+              "abbreviation": "PTS",
+              "displayValue": "117"
+            },
+            {
+              "name": "threePointPct",
+              "abbreviation": "3P%",
+              "displayValue": "30.4"
+            },
+            {
+              "name": "threePointFieldGoalsAttempted",
+              "abbreviation": "3PA",
+              "displayValue": "23"
+            },
+            {
+              "name": "threePointFieldGoalsMade",
+              "abbreviation": "3PM",
+              "displayValue": "7"
+            },
+            {
+              "name": "avgPoints",
+              "abbreviation": "PTS",
+              "displayValue": "117.0"
+            },
+            {
+              "name": "avgAssists",
+              "abbreviation": "AST",
+              "displayValue": "33.0"
+            },
+            {
+              "name": "threePointFieldGoalPct",
+              "abbreviation": "3P%",
+              "displayValue": "30.4"
+            }
+          ],
+          "leaders": [
+            {
+              "name": "points",
+              "displayName": "Points",
+              "shortDisplayName": "Pts",
+              "abbreviation": "Pts",
+              "leaders": [
+                {
+                  "displayValue": "54",
+                  "value": 54.0,
+                  "athlete": {
+                    "id": "4433134",
+                    "fullName": "Scottie Barnes",
+                    "displayName": "Scottie Barnes",
+                    "shortName": "S. Barnes",
+                    "links": [
+                      {
+                        "rel": [
+                          "playercard",
+                          "desktop",
+                          "athlete"
+                        ],
+                        "href": "https://www.espn.com/nba/player/_/id/4433134/scottie-barnes"
+                      }
+                    ],
+                    "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4433134.png",
+                    "jersey": "4",
+                    "position": {
+                      "abbreviation": "F"
+                    },
+                    "team": {
+                      "id": "28"
+                    },
+                    "active": true
+                  },
+                  "team": {
+                    "id": "28"
+                  }
+                }
+              ]
+            },
+            {
+              "name": "rebounds",
+              "displayName": "Rebounds",
+              "shortDisplayName": "Reb",
+              "abbreviation": "Reb",
+              "leaders": [
+                {
+                  "displayValue": "10",
+                  "value": 10.0,
+                  "athlete": {
+                    "id": "3134908",
+                    "fullName": "Jakob Poeltl",
+                    "displayName": "Jakob Poeltl",
+                    "shortName": "J. Poeltl",
+                    "links": [
+                      {
+                        "rel": [
+                          "playercard",
+                          "desktop",
+                          "athlete"
+                        ],
+                        "href": "https://www.espn.com/nba/player/_/id/3134908/jakob-poeltl"
+                      }
+                    ],
+                    "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/3134908.png",
+                    "jersey": "19",
+                    "position": {
+                      "abbreviation": "C"
+                    },
+                    "team": {
+                      "id": "28"
+                    },
+                    "active": true
+                  },
+                  "team": {
+                    "id": "28"
+                  }
+                }
+              ]
+            },
+            {
+              "name": "assists",
+              "displayName": "Assists",
+              "shortDisplayName": "Ast",
+              "abbreviation": "Ast",
+              "leaders": [
+                {
+                  "displayValue": "10",
+                  "value": 10.0,
+                  "athlete": {
+                    "id": "4395724",
+                    "fullName": "Immanuel Quickley",
+                    "displayName": "Immanuel Quickley",
+                    "shortName": "I. Quickley",
+                    "links": [
+                      {
+                        "rel": [
+                          "playercard",
+                          "desktop",
+                          "athlete"
+                        ],
+                        "href": "https://www.espn.com/nba/player/_/id/4395724/immanuel-quickley"
+                      }
+                    ],
+                    "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4395724.png",
+                    "jersey": "5",
+                    "position": {
+                      "abbreviation": "G"
+                    },
+                    "team": {
+                      "id": "28"
+                    },
+                    "active": true
+                  },
+                  "team": {
+                    "id": "28"
+                  }
+                }
+              ]
+            },
+            {
+              "name": "rating",
+              "displayName": "Rating",
+              "shortDisplayName": "RAT",
+              "abbreviation": "RAT",
+              "leaders": [
+                {
+                  "displayValue": "54 PTS, 7 REB, 7 AST",
+                  "value": 80.55000305175781,
+                  "athlete": {
+                    "id": "4433134",
+                    "fullName": "Scottie Barnes",
+                    "displayName": "Scottie Barnes",
+                    "shortName": "S. Barnes",
+                    "links": [
+                      {
+                        "rel": [
+                          "playercard",
+                          "desktop",
+                          "athlete"
+                        ],
+                        "href": "https://www.espn.com/nba/player/_/id/4433134/scottie-barnes"
+                      }
+                    ],
+                    "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4433134.png",
+                    "jersey": "4",
+                    "position": {
+                      "abbreviation": "F"
+                    },
+                    "team": {
+                      "id": "28"
+                    },
+                    "active": true
+                  },
+                  "team": {
+                    "id": "28"
+                  }
+                }
+              ]
+            }
+          ],
+          "records": [
+            {
+              "name": "overall",
+              "abbreviation": "Game",
+              "type": "total",
+              "summary": "9-13"
+            },
+            {
+              "name": "Home",
+              "type": "home",
+              "summary": "5-7"
+            },
+            {
+              "name": "Road",
+              "type": "road",
+              "summary": "4-6"
+            }
+          ]
+        },
+        {
+          "id": "30",
+          "uid": "s:40~l:46~t:30",
+          "type": "team",
+          "order": 1,
+          "homeAway": "away",
+          "winner": false,
+          "team": {
+            "id": "30",
+            "uid": "s:40~l:46~t:30",
+            "location": "Charlotte",
+            "name": "Hornets",
+            "abbreviation": "CHA",
+            "displayName": "Charlotte Hornets",
+            "shortDisplayName": "Hornets",
+            "color": "008ca8",
+            "alternateColor": "1d1060",
+            "isActive": true,
+            "venue": {
+              "id": "1893"
+            },
+            "links": [
+              {
+                "rel": [
+                  "clubhouse",
+                  "desktop",
+                  "team"
+                ],
+                "href": "https://www.espn.com/nba/team/_/name/cha/charlotte-hornets",
+                "text": "Clubhouse",
+                "isExternal": false,
+                "isPremium": false
+              },
+              {
+                "rel": [
+                  "roster",
+                  "desktop",
+                  "team"
+                ],
+                "href": "https://www.espn.com/nba/team/roster/_/name/cha/charlotte-hornets",
+                "text": "Roster",
+                "isExternal": false,
+                "isPremium": false
+              },
+              {
+                "rel": [
+                  "roster",
+                  "sportscenter",
+                  "app",
+                  "team"
+                ],
+                "href": "sportscenter://x-callback-url/showClubhouse?uid=s:40~l:46~t:30&section=roster",
+                "text": "Roster",
+                "isExternal": false,
+                "isPremium": false
+              },
+              {
+                "rel": [
+                  "stats",
+                  "desktop",
+                  "team"
+                ],
+                "href": "https://www.espn.com/nba/team/stats/_/name/cha/charlotte-hornets",
+                "text": "Statistics",
+                "isExternal": false,
+                "isPremium": false
+              },
+              {
+                "rel": [
+                  "stats",
+                  "sportscenter",
+                  "app",
+                  "team"
+                ],
+                "href": "sportscenter://x-callback-url/showClubhouse?uid=s:40~l:46~t:30&section=stats",
+                "text": "Statistics",
+                "isExternal": false,
+                "isPremium": false
+              },
+              {
+                "rel": [
+                  "schedule",
+                  "desktop",
+                  "team"
+                ],
+                "href": "https://www.espn.com/nba/team/schedule/_/name/cha",
+                "text": "Schedule",
+                "isExternal": false,
+                "isPremium": false
+              },
+              {
+                "rel": [
+                  "schedule",
+                  "sportscenter",
+                  "app",
+                  "team"
+                ],
+                "href": "sportscenter://x-callback-url/showClubhouse?uid=s:40~l:46~t:30&section=scores",
+                "text": "Schedule",
+                "isExternal": false,
+                "isPremium": false
+              }
+            ],
+            "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cha.png",
+            "logoDark": "https://a.espncdn.com/i/teamlogos/nba/500-dark/scoreboard/cha.png"
+          },
+          "score": "111",
+          "linescores": [
+            {
+              "value": 23.0,
+              "displayValue": "23",
+              "period": 1
+            },
+            {
+              "value": 30.0,
+              "displayValue": "30",
+              "period": 2
+            },
+            {
+              "value": 30.0,
+              "displayValue": "30",
+              "period": 3
+            },
+            {
+              "value": 28.0,
+              "displayValue": "28",
+              "period": 4
+            }
+          ],
+          "statistics": [
+            {
+              "name": "rebounds",
+              "abbreviation": "REB",
+              "displayValue": "47"
+            },
+            {
+              "name": "avgRebounds",
+              "abbreviation": "REB",
+              "displayValue": "47.0"
+            },
+            {
+              "name": "assists",
+              "abbreviation": "AST",
+              "displayValue": "15"
+            },
+            {
+              "name": "fieldGoalsAttempted",
+              "abbreviation": "FGA",
+              "displayValue": "88"
+            },
+            {
+              "name": "fieldGoalsMade",
+              "abbreviation": "FGM",
+              "displayValue": "34"
+            },
+            {
+              "name": "fieldGoalPct",
+              "abbreviation": "FG%",
+              "displayValue": "38.6"
+            },
+            {
+              "name": "freeThrowPct",
+              "abbreviation": "FT%",
+              "displayValue": "78.9"
+            },
+            {
+              "name": "freeThrowsAttempted",
+              "abbreviation": "FTA",
+              "displayValue": "38"
+            },
+            {
+              "name": "freeThrowsMade",
+              "abbreviation": "FTM",
+              "displayValue": "30"
+            },
+            {
+              "name": "points",
+              "abbreviation": "PTS",
+              "displayValue": "111"
+            },
+            {
+              "name": "threePointPct",
+              "abbreviation": "3P%",
+              "displayValue": "40.6"
+            },
+            {
+              "name": "threePointFieldGoalsAttempted",
+              "abbreviation": "3PA",
+              "displayValue": "32"
+            },
+            {
+              "name": "threePointFieldGoalsMade",
+              "abbreviation": "3PM",
+              "displayValue": "13"
+            },
+            {
+              "name": "avgPoints",
+              "abbreviation": "PTS",
+              "displayValue": "111.0"
+            },
+            {
+              "name": "avgAssists",
+              "abbreviation": "AST",
+              "displayValue": "15.0"
+            },
+            {
+              "name": "threePointFieldGoalPct",
+              "abbreviation": "3P%",
+              "displayValue": "40.6"
+            }
+          ],
+          "leaders": [
+            {
+              "name": "points",
+              "displayName": "Points",
+              "shortDisplayName": "Pts",
+              "abbreviation": "Pts",
+              "leaders": [
+                {
+                  "displayValue": "24",
+                  "value": 24.0,
+                  "athlete": {
+                    "id": "4396971",
+                    "fullName": "Naz Reid",
+                    "displayName": "Naz Reid",
+                    "shortName": "N. Reid",
+                    "links": [
+                      {
+                        "rel": [
+                          "playercard",
+                          "desktop",
+                          "athlete"
+                        ],
+                        "href": "https://www.espn.com/nba/player/_/id/4396971/naz-reid"
+                      }
+                    ],
+                    "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4396971.png",
+                    "jersey": "0",
+                    "position": {
+                      "abbreviation": "C"
+                    },
+                    "team": {
+                      "id": "30"
+                    },
+                    "active": true
+                  },
+                  "team": {
+                    "id": "30"
+                  }
+                }
+              ]
+            },
+            {
+              "name": "rebounds",
+              "displayName": "Rebounds",
+              "shortDisplayName": "Reb",
+              "abbreviation": "Reb",
+              "leaders": [
+                {
+                  "displayValue": "14",
+                  "value": 14.0,
+                  "athlete": {
+                    "id": "4396971",
+                    "fullName": "Naz Reid",
+                    "displayName": "Naz Reid",
+                    "shortName": "N. Reid",
+                    "links": [
+                      {
+                        "rel": [
+                          "playercard",
+                          "desktop",
+                          "athlete"
+                        ],
+                        "href": "https://www.espn.com/nba/player/_/id/4396971/naz-reid"
+                      }
+                    ],
+                    "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4396971.png",
+                    "jersey": "0",
+                    "position": {
+                      "abbreviation": "C"
+                    },
+                    "team": {
+                      "id": "30"
+                    },
+                    "active": true
+                  },
+                  "team": {
+                    "id": "30"
+                  }
+                }
+              ]
+            },
+            {
+              "name": "assists",
+              "displayName": "Assists",
+              "shortDisplayName": "Ast",
+              "abbreviation": "Ast",
+              "leaders": [
+                {
+                  "displayValue": "3",
+                  "value": 3.0,
+                  "athlete": {
+                    "id": "4395651",
+                    "fullName": "Coby White",
+                    "displayName": "Coby White",
+                    "shortName": "C. White",
+                    "links": [
+                      {
+                        "rel": [
+                          "playercard",
+                          "desktop",
+                          "athlete"
+                        ],
+                        "href": "https://www.espn.com/nba/player/_/id/4395651/coby-white"
+                      }
+                    ],
+                    "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4395651.png",
+                    "jersey": "3",
+                    "position": {
+                      "abbreviation": "G"
+                    },
+                    "team": {
+                      "id": "30"
+                    },
+                    "active": true
+                  },
+                  "team": {
+                    "id": "30"
+                  }
+                }
+              ]
+            },
+            {
+              "name": "rating",
+              "displayName": "Rating",
+              "shortDisplayName": "RAT",
+              "abbreviation": "RAT",
+              "leaders": [
+                {
+                  "displayValue": "24 PTS, 14 REB",
+                  "value": 42.25,
+                  "athlete": {
+                    "id": "4396971",
+                    "fullName": "Naz Reid",
+                    "displayName": "Naz Reid",
+                    "shortName": "N. Reid",
+                    "links": [
+                      {
+                        "rel": [
+                          "playercard",
+                          "desktop",
+                          "athlete"
+                        ],
+                        "href": "https://www.espn.com/nba/player/_/id/4396971/naz-reid"
+                      }
+                    ],
+                    "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4396971.png",
+                    "jersey": "0",
+                    "position": {
+                      "abbreviation": "C"
+                    },
+                    "team": {
+                      "id": "30"
+                    },
+                    "active": true
+                  },
+                  "team": {
+                    "id": "30"
+                  }
+                }
+              ]
+            }
+          ],
+          "records": [
+            {
+              "name": "overall",
+              "abbreviation": "Game",
+              "type": "total",
+              "summary": "5-16"
+            },
+            {
+              "name": "Home",
+              "type": "home",
+              "summary": "4-7"
+            },
+            {
+              "name": "Road",
+              "type": "road",
+              "summary": "1-9"
+            }
+          ]
+        }
+      ],
+      "collected_at": "2026-12-08T22:13:37.615247+00:00"
+    },
     {
       "game_id": "401910088",
       "date": "2026-12-03T01:00Z",
@@ -799,7 +1596,7 @@
           ]
         }
       ],
-      "collected_at": "2026-12-08T00:20:10.275290+00:00"
+      "collected_at": "2026-12-08T22:13:38.731215+00:00"
     }
   ]
 }
