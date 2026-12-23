@@ -2323,7 +2323,7 @@
                 "status": "Day-To-Day",
                 "injuries": {
                   "status": "Day-To-Day",
-                  "date": "2026-12-22T15:02Z",
+                  "date": "2026-12-23T15:01Z",
                   "type": {
                     "id": "6",
                     "name": "INJURY_STATUS_DAYTODAY",
@@ -2339,7 +2339,7 @@
                     "type": "Elbow",
                     "location": "Arm",
                     "side": "Right",
-                    "returnDate": "2026-12-22"
+                    "returnDate": "2026-12-23"
                   }
                 }
               },
@@ -2423,7 +2423,7 @@
                 "status": "Day-To-Day",
                 "injuries": {
                   "status": "Day-To-Day",
-                  "date": "2026-12-22T15:02Z",
+                  "date": "2026-12-23T15:01Z",
                   "type": {
                     "id": "6",
                     "name": "INJURY_STATUS_DAYTODAY",
@@ -2439,7 +2439,7 @@
                     "type": "Elbow",
                     "location": "Arm",
                     "side": "Right",
-                    "returnDate": "2026-12-22"
+                    "returnDate": "2026-12-23"
                   }
                 }
               },
@@ -2532,7 +2532,7 @@
                 "status": "Day-To-Day",
                 "injuries": {
                   "status": "Day-To-Day",
-                  "date": "2026-12-22T15:02Z",
+                  "date": "2026-12-23T15:01Z",
                   "type": {
                     "id": "6",
                     "name": "INJURY_STATUS_DAYTODAY",
@@ -2548,7 +2548,7 @@
                     "type": "Elbow",
                     "location": "Arm",
                     "side": "Right",
-                    "returnDate": "2026-12-22"
+                    "returnDate": "2026-12-23"
                   }
                 }
               },
@@ -3046,6 +3046,67 @@
       },
       "injuries": [
         {
+          "status": "Day-To-Day",
+          "date": "2026-12-23T15:00Z",
+          "athlete": {
+            "id": "3134908",
+            "uid": "s:40~l:46~a:3134908",
+            "guid": "a5b22bdb-e9e3-f482-72f9-06db2e339aff",
+            "lastName": "Poeltl",
+            "fullName": "Jakob Poeltl",
+            "displayName": "Jakob Poeltl",
+            "shortName": "J. Poeltl",
+            "links": [
+              {
+                "rel": [
+                  "playercard",
+                  "desktop",
+                  "athlete"
+                ],
+                "href": "https://www.espn.com/nba/player/_/id/3134908/jakob-poeltl",
+                "text": "Player Card"
+              }
+            ],
+            "headshot": {
+              "href": "https://a.espncdn.com/i/headshots/nba/players/full/3134908.png",
+              "alt": "Jakob Poeltl"
+            },
+            "jersey": "19",
+            "position": {
+              "name": "Center",
+              "displayName": "Center",
+              "abbreviation": "C"
+            },
+            "collegeAthlete": {
+              "$ref": "http://sports.core.api.espn.pvt/v2/sports/basketball/leagues/mens-college-basketball/athletes/3134908?lang=en&region=us"
+            },
+            "status": {
+              "id": "1",
+              "name": "Active",
+              "type": "active",
+              "abbreviation": "Active"
+            }
+          },
+          "type": {
+            "id": "6",
+            "name": "INJURY_STATUS_DAYTODAY",
+            "description": "day-to-day",
+            "abbreviation": "DD"
+          },
+          "details": {
+            "fantasyStatus": {
+              "description": "GTD",
+              "abbreviation": "GTD",
+              "displayDescription": "GTD"
+            },
+            "type": "Oblique",
+            "location": "Torso",
+            "detail": "Strain",
+            "side": "Right",
+            "returnDate": "2026-12-23"
+          }
+        },
+        {
           "status": "Out",
           "date": "2026-12-21T21:33Z",
           "athlete": {
@@ -3104,67 +3165,6 @@
             "detail": "Sprain",
             "side": "Left",
             "returnDate": "2026-12-28"
-          }
-        },
-        {
-          "status": "Day-To-Day",
-          "date": "2026-12-21T21:31Z",
-          "athlete": {
-            "id": "3134908",
-            "uid": "s:40~l:46~a:3134908",
-            "guid": "a5b22bdb-e9e3-f482-72f9-06db2e339aff",
-            "lastName": "Poeltl",
-            "fullName": "Jakob Poeltl",
-            "displayName": "Jakob Poeltl",
-            "shortName": "J. Poeltl",
-            "links": [
-              {
-                "rel": [
-                  "playercard",
-                  "desktop",
-                  "athlete"
-                ],
-                "href": "https://www.espn.com/nba/player/_/id/3134908/jakob-poeltl",
-                "text": "Player Card"
-              }
-            ],
-            "headshot": {
-              "href": "https://a.espncdn.com/i/headshots/nba/players/full/3134908.png",
-              "alt": "Jakob Poeltl"
-            },
-            "jersey": "19",
-            "position": {
-              "name": "Center",
-              "displayName": "Center",
-              "abbreviation": "C"
-            },
-            "collegeAthlete": {
-              "$ref": "http://sports.core.api.espn.pvt/v2/sports/basketball/leagues/mens-college-basketball/athletes/3134908?lang=en&region=us"
-            },
-            "status": {
-              "id": "1",
-              "name": "Active",
-              "type": "active",
-              "abbreviation": "Active"
-            }
-          },
-          "type": {
-            "id": "6",
-            "name": "INJURY_STATUS_DAYTODAY",
-            "description": "day-to-day",
-            "abbreviation": "DD"
-          },
-          "details": {
-            "fantasyStatus": {
-              "description": "GTD",
-              "abbreviation": "GTD",
-              "displayDescription": "GTD"
-            },
-            "type": "Oblique",
-            "location": "Torso",
-            "detail": "Strain",
-            "side": "Right",
-            "returnDate": "2026-12-22"
           }
         },
         {
@@ -3358,7 +3358,66 @@
       "injuries": [
         {
           "status": "Day-To-Day",
-          "date": "2026-12-22T15:02Z",
+          "date": "2026-12-23T15:01Z",
+          "athlete": {
+            "id": "3213",
+            "uid": "s:40~l:46~a:3213",
+            "guid": "b79dd16a-5d4b-d704-9b0c-eaa9ec3df217",
+            "lastName": "Horford",
+            "fullName": "Al Horford",
+            "displayName": "Al Horford",
+            "shortName": "A. Horford",
+            "links": [
+              {
+                "rel": [
+                  "playercard",
+                  "desktop",
+                  "athlete"
+                ],
+                "href": "https://www.espn.com/nba/player/_/id/3213/al-horford",
+                "text": "Player Card"
+              }
+            ],
+            "headshot": {
+              "href": "https://a.espncdn.com/i/headshots/nba/players/full/3213.png",
+              "alt": "Al Horford"
+            },
+            "jersey": "20",
+            "position": {
+              "name": "Center",
+              "displayName": "Center",
+              "abbreviation": "C"
+            },
+            "collegeAthlete": {
+              "$ref": "http://sports.core.api.espn.pvt/v2/sports/basketball/leagues/mens-college-basketball/athletes/24424?lang=en&region=us"
+            },
+            "status": {
+              "id": "1",
+              "name": "Active",
+              "type": "active",
+              "abbreviation": "Active"
+            }
+          },
+          "type": {
+            "id": "6",
+            "name": "INJURY_STATUS_DAYTODAY",
+            "description": "day-to-day",
+            "abbreviation": "DD"
+          },
+          "details": {
+            "fantasyStatus": {
+              "description": "GTD",
+              "abbreviation": "GTD",
+              "displayDescription": "GTD"
+            },
+            "type": "Back",
+            "location": "Torso",
+            "returnDate": "2026-12-23"
+          }
+        },
+        {
+          "status": "Day-To-Day",
+          "date": "2026-12-23T15:01Z",
           "athlete": {
             "id": "3975",
             "uid": "s:40~l:46~a:3975",
@@ -3413,73 +3472,12 @@
             "type": "Elbow",
             "location": "Arm",
             "side": "Right",
-            "returnDate": "2026-12-22"
-          }
-        },
-        {
-          "status": "Day-To-Day",
-          "date": "2026-12-22T01:28Z",
-          "athlete": {
-            "id": "3134903",
-            "uid": "s:40~l:46~a:3134903",
-            "guid": "117398eb-5ae3-3cf1-97e5-44dfcc092549",
-            "lastName": "Payton II",
-            "fullName": "Gary Payton II",
-            "displayName": "Gary Payton II",
-            "shortName": "G. Payton II",
-            "links": [
-              {
-                "rel": [
-                  "playercard",
-                  "desktop",
-                  "athlete"
-                ],
-                "href": "https://www.espn.com/nba/player/_/id/3134903/gary-payton-ii",
-                "text": "Player Card"
-              }
-            ],
-            "headshot": {
-              "href": "https://a.espncdn.com/i/headshots/nba/players/full/3134903.png",
-              "alt": "Gary Payton II"
-            },
-            "jersey": "0",
-            "position": {
-              "name": "Guard",
-              "displayName": "Guard",
-              "abbreviation": "G"
-            },
-            "collegeAthlete": {
-              "$ref": "http://sports.core.api.espn.pvt/v2/sports/basketball/leagues/mens-college-basketball/athletes/3134903?lang=en&region=us"
-            },
-            "status": {
-              "id": "1",
-              "name": "Active",
-              "type": "active",
-              "abbreviation": "Active"
-            }
-          },
-          "type": {
-            "id": "6",
-            "name": "INJURY_STATUS_DAYTODAY",
-            "description": "day-to-day",
-            "abbreviation": "DD"
-          },
-          "details": {
-            "fantasyStatus": {
-              "description": "GTD",
-              "abbreviation": "GTD",
-              "displayDescription": "GTD"
-            },
-            "type": "Ankle",
-            "location": "Leg",
-            "detail": "Sprain",
-            "side": "Left",
-            "returnDate": "2026-12-22"
+            "returnDate": "2026-12-23"
           }
         },
         {
           "status": "Out",
-          "date": "2026-12-22T01:25Z",
+          "date": "2026-12-23T02:39Z",
           "athlete": {
             "id": "4066436",
             "uid": "s:40~l:46~a:4066436",
@@ -3535,71 +3533,12 @@
             "location": "Leg",
             "detail": "Soreness",
             "side": "Left",
-            "returnDate": "2026-12-22"
+            "returnDate": "2026-12-23"
           }
         },
         {
-          "status": "Day-To-Day",
-          "date": "2026-12-22T01:23Z",
-          "athlete": {
-            "id": "3213",
-            "uid": "s:40~l:46~a:3213",
-            "guid": "b79dd16a-5d4b-d704-9b0c-eaa9ec3df217",
-            "lastName": "Horford",
-            "fullName": "Al Horford",
-            "displayName": "Al Horford",
-            "shortName": "A. Horford",
-            "links": [
-              {
-                "rel": [
-                  "playercard",
-                  "desktop",
-                  "athlete"
-                ],
-                "href": "https://www.espn.com/nba/player/_/id/3213/al-horford",
-                "text": "Player Card"
-              }
-            ],
-            "headshot": {
-              "href": "https://a.espncdn.com/i/headshots/nba/players/full/3213.png",
-              "alt": "Al Horford"
-            },
-            "jersey": "20",
-            "position": {
-              "name": "Center",
-              "displayName": "Center",
-              "abbreviation": "C"
-            },
-            "collegeAthlete": {
-              "$ref": "http://sports.core.api.espn.pvt/v2/sports/basketball/leagues/mens-college-basketball/athletes/24424?lang=en&region=us"
-            },
-            "status": {
-              "id": "1",
-              "name": "Active",
-              "type": "active",
-              "abbreviation": "Active"
-            }
-          },
-          "type": {
-            "id": "6",
-            "name": "INJURY_STATUS_DAYTODAY",
-            "description": "day-to-day",
-            "abbreviation": "DD"
-          },
-          "details": {
-            "fantasyStatus": {
-              "description": "GTD",
-              "abbreviation": "GTD",
-              "displayDescription": "GTD"
-            },
-            "type": "Back",
-            "location": "Torso",
-            "returnDate": "2026-12-22"
-          }
-        },
-        {
-          "status": "Day-To-Day",
-          "date": "2026-12-22T01:23Z",
+          "status": "Out",
+          "date": "2026-12-22T20:23Z",
           "athlete": {
             "id": "6589",
             "uid": "s:40~l:46~a:6589",
@@ -3640,10 +3579,10 @@
             }
           },
           "type": {
-            "id": "6",
-            "name": "INJURY_STATUS_DAYTODAY",
-            "description": "day-to-day",
-            "abbreviation": "DD"
+            "id": "4",
+            "name": "INJURY_STATUS_OUT",
+            "description": "out",
+            "abbreviation": "O"
           },
           "details": {
             "fantasyStatus": {
@@ -3653,7 +3592,68 @@
             },
             "type": "Abdomen",
             "location": "Torso",
-            "returnDate": "2026-12-22"
+            "returnDate": "2026-12-23"
+          }
+        },
+        {
+          "status": "Out",
+          "date": "2026-12-11T01:09Z",
+          "athlete": {
+            "id": "4432171",
+            "uid": "s:40~l:46~a:4432171",
+            "guid": "dd869c0b-ea23-34a4-ae00-f343db752592",
+            "lastName": "Moody",
+            "fullName": "Moses Moody",
+            "displayName": "Moses Moody",
+            "shortName": "M. Moody",
+            "links": [
+              {
+                "rel": [
+                  "playercard",
+                  "desktop",
+                  "athlete"
+                ],
+                "href": "https://www.espn.com/nba/player/_/id/4432171/moses-moody",
+                "text": "Player Card"
+              }
+            ],
+            "headshot": {
+              "href": "https://a.espncdn.com/i/headshots/nba/players/full/4432171.png",
+              "alt": "Moses Moody"
+            },
+            "jersey": "4",
+            "position": {
+              "name": "Guard",
+              "displayName": "Guard",
+              "abbreviation": "G"
+            },
+            "collegeAthlete": {
+              "$ref": "http://sports.core.api.espn.pvt/v2/sports/basketball/leagues/mens-college-basketball/athletes/4432171?lang=en&region=us"
+            },
+            "status": {
+              "id": "1",
+              "name": "Active",
+              "type": "active",
+              "abbreviation": "Active"
+            }
+          },
+          "type": {
+            "id": "4",
+            "name": "INJURY_STATUS_OUT",
+            "description": "out",
+            "abbreviation": "O"
+          },
+          "details": {
+            "fantasyStatus": {
+              "description": "OUT",
+              "abbreviation": "OUT",
+              "displayDescription": "Out"
+            },
+            "type": "Knee",
+            "location": "Leg",
+            "detail": "Surgery",
+            "side": "Left",
+            "returnDate": "2027-01-15"
           }
         }
       ]
@@ -3686,7 +3686,7 @@
     {
       "provider": {
         "id": "100",
-        "name": "Draft Kings",
+        "name": "DraftKings",
         "priority": 1,
         "logos": [
           {
@@ -3737,7 +3737,7 @@
             "home",
             "desktop",
             "bets",
-            "draft-kings"
+            "draftkings"
           ],
           "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35206237%3Foutcomes%3D0ML87712524_1",
           "text": "Home Bet",
@@ -3751,7 +3751,7 @@
             "away",
             "desktop",
             "bets",
-            "draft-kings"
+            "draftkings"
           ],
           "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35206237%3Foutcomes%3D0ML87712524_3",
           "text": "Away Bet",
@@ -4074,537 +4074,6 @@
     },
     "articles": [
       {
-        "id": 50853637,
-        "nowId": "1-50853637",
-        "contentKey": "50853637-1-6-1",
-        "dataSourceIdentifier": "375d98c12a9c6",
-        "type": "Story",
-        "headline": "Fantasy adds, NBA bets to make for Tuesday: Murray-Boyles, McCain lead streamers",
-        "description": "Eric Moody breaks down Tuesday's NBA slate, highlighting the fantasy streamers to add and bets to make.",
-        "lastModified": "2026-12-22T15:21:56Z",
-        "published": "2026-12-22T15:21:56Z",
-        "images": [
-          {
-            "dataSourceIdentifier": "da7a39b0e6bc2",
-            "id": 50858089,
-            "type": "header",
-            "name": "Collin Murray-Boyles [1296x729]",
-            "caption": "Collin Murray-Boyles has been an all-around producer for the Toronto Raptors lately.",
-            "credit": "Photo by Bailey McLean/Getty Images)",
-            "height": 729,
-            "width": 1296,
-            "url": "https://a.espncdn.com/photo/2026/1222/r1763221_1296x729_16-9.jpg"
-          },
-          {
-            "type": "Media",
-            "name": "Cooper Flagg puts up 48 points to power Mavs past Bulls",
-            "caption": "Cooper Flagg puts up 48 points to power Mavs past Bulls",
-            "height": 324,
-            "width": 576,
-            "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1219/ss_20261219_222324947_3799222/ss_20261219_222324947_3799222.jpg"
-          }
-        ],
-        "categories": [
-          {
-            "id": 12025,
-            "type": "league",
-            "guid": "12c6e39f-b760-49b1-8e4c-b3eb90814c34",
-            "description": "Fantasy NBA",
-            "sportId": 0,
-            "leagueId": 3090,
-            "league": {
-              "id": 3090,
-              "description": "Fantasy NBA"
-            }
-          },
-          {
-            "id": 9577,
-            "type": "league",
-            "uid": "s:40~l:46",
-            "guid": "7b3729c9-7f69-308a-bf8a-ee15a6aba154",
-            "description": "NBA",
-            "sportId": 46,
-            "leagueId": 46,
-            "league": {
-              "id": 46,
-              "description": "NBA",
-              "abbreviation": "NBA",
-              "links": {
-                "mobile": {
-                  "leagues": {
-                    "href": "https://www.espn.com/nba/"
-                  }
-                },
-                "web": {
-                  "leagues": {
-                    "href": "https://www.espn.com/nba/"
-                  }
-                }
-              }
-            }
-          },
-          {
-            "id": 141870,
-            "type": "topic",
-            "guid": "ca127063-3a37-f49a-a3fc-0eeb89492361",
-            "description": "news - fantasy",
-            "sportId": 0,
-            "topicId": 240
-          },
-          {
-            "id": 152380,
-            "type": "topic",
-            "guid": "db281b05-18c1-d96f-e85b-0688b06f2854",
-            "description": "news - fantasy basketball",
-            "sportId": 0,
-            "topicId": 400
-          },
-          {
-            "id": 129403,
-            "type": "topic",
-            "guid": "35ca0660-5953-cf5d-cd90-758abb379355",
-            "description": "news - nba",
-            "sportId": 0,
-            "topicId": 122
-          },
-          {
-            "id": 632844,
-            "type": "athlete",
-            "uid": "s:40~l:46~a:4683778",
-            "guid": "8c566cd5-1e08-353e-8490-f62a71496016",
-            "description": "Jared McCain",
-            "sportId": 46,
-            "athleteId": 4683778,
-            "athlete": {
-              "id": 4683778,
-              "description": "Jared McCain",
-              "links": {
-                "mobile": {
-                  "athletes": {
-                    "href": "https://www.espn.com/nba/player/_/id/4683778/jared-mccain"
-                  }
-                },
-                "web": {
-                  "athletes": {
-                    "href": "https://www.espn.com/nba/player/_/id/4683778/jared-mccain"
-                  }
-                }
-              }
-            }
-          },
-          {
-            "id": 632624,
-            "type": "athlete",
-            "uid": "s:40~l:46~a:5093267",
-            "guid": "8cca71b9-6ade-316f-9b13-a2486e0dbd46",
-            "description": "Collin Murray-Boyles",
-            "sportId": 46,
-            "athleteId": 5093267,
-            "athlete": {
-              "id": 5093267,
-              "description": "Collin Murray-Boyles",
-              "links": {
-                "mobile": {
-                  "athletes": {
-                    "href": "https://www.espn.com/nba/player/_/id/5093267/collin-murray-boyles"
-                  }
-                },
-                "web": {
-                  "athletes": {
-                    "href": "https://www.espn.com/nba/player/_/id/5093267/collin-murray-boyles"
-                  }
-                }
-              }
-            }
-          },
-          {
-            "id": 667305,
-            "type": "athlete",
-            "uid": "s:40~l:46~a:5211175",
-            "guid": "d9a14bbd-d184-3703-86ba-f0c17b732ab4",
-            "description": "Zaccharie Risacher",
-            "sportId": 46,
-            "athleteId": 5211175,
-            "athlete": {
-              "id": 5211175,
-              "description": "Zaccharie Risacher",
-              "links": {
-                "mobile": {
-                  "athletes": {
-                    "href": "https://www.espn.com/nba/player/_/id/5211175/zaccharie-risacher"
-                  }
-                },
-                "web": {
-                  "athletes": {
-                    "href": "https://www.espn.com/nba/player/_/id/5211175/zaccharie-risacher"
-                  }
-                }
-              }
-            }
-          },
-          {
-            "id": 689996,
-            "type": "athlete",
-            "uid": "s:40~l:46~a:5241364",
-            "guid": "2b6cd508-c5b8-379e-abe0-f6d8a94096bc",
-            "description": "Bennett Stirtz",
-            "sportId": 46,
-            "athleteId": 5241364,
-            "athlete": {
-              "id": 5241364,
-              "description": "Bennett Stirtz",
-              "links": {
-                "mobile": {
-                  "athletes": {
-                    "href": "https://www.espn.com/nba/player/_/id/5241364/bennett-stirtz"
-                  }
-                },
-                "web": {
-                  "athletes": {
-                    "href": "https://www.espn.com/nba/player/_/id/5241364/bennett-stirtz"
-                  }
-                }
-              }
-            }
-          }
-        ],
-        "byline": "Eric Moody",
-        "links": {
-          "api": {
-            "self": {
-              "href": "https://content.core.api.espn.com/v1/sports/news/50853637"
-            }
-          },
-          "app": {
-            "sportscenter": {
-              "href": "sportscenter://x-callback-url/showStory?uid=50853637"
-            }
-          },
-          "mobile": {
-            "href": "http://m.espn.go.com/wireless/story?storyId=50853637"
-          },
-          "web": {
-            "href": "https://www.espn.com/fantasy/basketball/story/_/id/50853637/fantasy-basketball-tips-nba-betting-picks-today"
-          }
-        },
-        "premium": false
-      },
-      {
-        "id": 50858756,
-        "nowId": "1-50858756",
-        "contentKey": "50858756-1-293-1",
-        "dataSourceIdentifier": "fb9bc358b0fcf",
-        "type": "Media",
-        "headline": "Stephen A.: Knicks spent too much time celebrating instead of preparing",
-        "description": "Stephen A.: Knicks spent too much time celebrating instead of preparing ",
-        "lastModified": "2026-12-22T16:35:22Z",
-        "published": "2026-12-22T16:35:22Z",
-        "images": [
-          {
-            "name": "Stephen A.: Knicks spent too much time celebrating instead of preparing",
-            "caption": "Stephen A.: Knicks spent too much time celebrating instead of preparing",
-            "alt": "",
-            "height": 324,
-            "width": 576,
-            "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1222/ss_20261222_111511291_3803158680/ss_20261222_111511291_3803158680.jpg"
-          }
-        ],
-        "categories": [
-          {
-            "id": 9577,
-            "type": "league",
-            "uid": "s:40~l:46",
-            "guid": "7b3729c9-7f69-308a-bf8a-ee15a6aba154",
-            "description": "NBA",
-            "sportId": 46,
-            "leagueId": 46,
-            "league": {
-              "id": 46,
-              "description": "NBA",
-              "abbreviation": "NBA",
-              "links": {
-                "mobile": {
-                  "leagues": {
-                    "href": "https://www.espn.com/nba/"
-                  }
-                },
-                "web": {
-                  "leagues": {
-                    "href": "https://www.espn.com/nba/"
-                  }
-                }
-              }
-            }
-          },
-          {
-            "id": 4293,
-            "type": "team",
-            "uid": "s:40~l:46~t:18",
-            "guid": "61719eb2-11c3-4e3d-90c3-0a1319fd850b",
-            "description": "New York Knicks",
-            "sportId": 46,
-            "teamId": 18,
-            "team": {
-              "id": 18,
-              "description": "New York Knicks",
-              "abbreviation": "NY",
-              "shortDisplayName": "Knicks",
-              "links": {
-                "mobile": {
-                  "teams": {
-                    "href": "https://www.espn.com/nba/team/_/name/ny/new-york-knicks"
-                  }
-                },
-                "web": {
-                  "teams": {
-                    "href": "https://www.espn.com/nba/team/_/name/ny/new-york-knicks"
-                  }
-                }
-              }
-            }
-          },
-          {
-            "id": 756521,
-            "type": "contributor",
-            "guid": "46e60515-dc1c-33ff-b46c-7790f6ac696d",
-            "description": "Stephen A. Smith",
-            "slug": "stephen-a.-smith",
-            "contributor": {
-              "id": 4320,
-              "description": "Stephen A. Smith"
-            }
-          },
-          {
-            "id": 730035,
-            "type": "editorialindicator",
-            "guid": "765b3968-7a2d-3d80-bded-8ba8b1e1cc03",
-            "description": "Verts - Exclude Content"
-          },
-          {
-            "id": 756047,
-            "type": "series",
-            "guid": "59fe7218-3b48-4543-8f24-7bafd3956f03",
-            "description": "First Take",
-            "series": {
-              "description": "First Take"
-            }
-          }
-        ],
-        "links": {
-          "api": {
-            "artwork": {
-              "href": "https://artwork.api.espn.com/artwork/collections/media/f323ccdc-56b3-4b93-a7ec-d6f87291b6bd"
-            },
-            "self": {
-              "href": "https://content.core.api.espn.com/v1/video/clips/50858756"
-            }
-          },
-          "sportscenter": {
-            "href": "sportscenter://x-callback-url/showVideo?videoID=50858756&videoDSI=fb9bc358b0fcf"
-          },
-          "web": {
-            "href": "https://www.espn.com/video/clip/_/id/50858756/knicks-spent-too-much-celebrating-preparing",
-            "self": {
-              "href": "https://www.espn.com/video/clip/_/id/50858756/knicks-spent-too-much-celebrating-preparing",
-              "dsi": {
-                "href": "https://www.espn.com/video/clip?id=fb9bc358b0fcf"
-              }
-            }
-          }
-        },
-        "premium": false
-      },
-      {
-        "id": 50858715,
-        "nowId": "1-50858715",
-        "contentKey": "50858715-1-5-1",
-        "dataSourceIdentifier": "278188c861379",
-        "type": "HeadlineNews",
-        "headline": "Sources: LeBron James expected to remove backing from youth circuit",
-        "description": "LeBron James is expected to dissolve his sponsorship of a youth basketball circuit and continue with Nike amid its split with Kevin Durant, sources told ESPN.",
-        "lastModified": "2026-12-22T16:44:00Z",
-        "published": "2026-12-22T16:44:00Z",
-        "images": [
-          {
-            "dataSourceIdentifier": "d86d687ed1430",
-            "id": 50493241,
-            "type": "header",
-            "name": "261115 lebron james photo [1296x729]",
-            "credit": "Bill Streicher/Imagn Images",
-            "height": 729,
-            "width": 1296,
-            "url": "https://a.espncdn.com/photo/2026/1115/r1746252_1296x729_16-9.jpg"
-          },
-          {
-            "type": "Media",
-            "name": "Stephen A. has some words for KD over Nike fallout",
-            "caption": "Stephen A. has some words for KD over Nike fallout",
-            "height": 324,
-            "width": 576,
-            "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1222/ss_20261222_105351475_3803145657/ss_20261222_105351475_3803145657.jpg"
-          }
-        ],
-        "categories": [
-          {
-            "id": 9385,
-            "type": "athlete",
-            "uid": "s:40~l:46~a:1966",
-            "guid": "1f6592b3-ff53-d321-8dc5-6038d48c1786",
-            "description": "LeBron James",
-            "sportId": 46,
-            "athleteId": 1966,
-            "athlete": {
-              "id": 1966,
-              "description": "LeBron James",
-              "links": {
-                "mobile": {
-                  "athletes": {
-                    "href": "https://www.espn.com/nba/player/_/id/1966/lebron-james"
-                  }
-                },
-                "web": {
-                  "athletes": {
-                    "href": "https://www.espn.com/nba/player/_/id/1966/lebron-james"
-                  }
-                }
-              }
-            }
-          },
-          {
-            "id": 4323,
-            "type": "team",
-            "uid": "s:40~l:46~t:20",
-            "guid": "ca1685ed-b799-53e4-7924-e58ea6eb8f3a",
-            "description": "Philadelphia 76ers",
-            "sportId": 46,
-            "teamId": 20,
-            "team": {
-              "id": 20,
-              "description": "Philadelphia 76ers",
-              "abbreviation": "PHI",
-              "shortDisplayName": "76ers",
-              "links": {
-                "mobile": {
-                  "teams": {
-                    "href": "https://www.espn.com/nba/team/_/name/phi/philadelphia-76ers"
-                  }
-                },
-                "web": {
-                  "teams": {
-                    "href": "https://www.espn.com/nba/team/_/name/phi/philadelphia-76ers"
-                  }
-                }
-              }
-            }
-          },
-          {
-            "id": 51682,
-            "type": "athlete",
-            "uid": "s:40~l:46~a:3202",
-            "guid": "dc324fde-eee8-98e2-09ac-d31d8ad9909e",
-            "description": "Kevin Durant",
-            "sportId": 46,
-            "athleteId": 3202,
-            "athlete": {
-              "id": 3202,
-              "description": "Kevin Durant",
-              "links": {
-                "mobile": {
-                  "athletes": {
-                    "href": "https://www.espn.com/nba/player/_/id/3202/kevin-durant"
-                  }
-                },
-                "web": {
-                  "athletes": {
-                    "href": "https://www.espn.com/nba/player/_/id/3202/kevin-durant"
-                  }
-                }
-              }
-            }
-          },
-          {
-            "id": 4517,
-            "type": "team",
-            "uid": "s:40~l:46~t:10",
-            "guid": "78113ad4-1ac7-0c04-dada-388a6ff4e15e",
-            "description": "Houston Rockets",
-            "sportId": 46,
-            "teamId": 10,
-            "team": {
-              "id": 10,
-              "description": "Houston Rockets",
-              "abbreviation": "HOU",
-              "shortDisplayName": "Rockets",
-              "links": {
-                "mobile": {
-                  "teams": {
-                    "href": "https://www.espn.com/nba/team/_/name/hou/houston-rockets"
-                  }
-                },
-                "web": {
-                  "teams": {
-                    "href": "https://www.espn.com/nba/team/_/name/hou/houston-rockets"
-                  }
-                }
-              }
-            }
-          },
-          {
-            "id": 9577,
-            "type": "league",
-            "uid": "s:40~l:46",
-            "guid": "7b3729c9-7f69-308a-bf8a-ee15a6aba154",
-            "description": "NBA",
-            "sportId": 46,
-            "leagueId": 46,
-            "league": {
-              "id": 46,
-              "description": "NBA",
-              "abbreviation": "NBA",
-              "links": {
-                "mobile": {
-                  "leagues": {
-                    "href": "https://www.espn.com/nba/"
-                  }
-                },
-                "web": {
-                  "leagues": {
-                    "href": "https://www.espn.com/nba/"
-                  }
-                }
-              }
-            }
-          },
-          {
-            "id": 409224,
-            "type": "topic",
-            "guid": "52313677-19f8-b106-ec91-d8d17e6087fe",
-            "description": "news",
-            "sportId": 0,
-            "topicId": 781
-          }
-        ],
-        "links": {
-          "api": {
-            "self": {
-              "href": "https://content.core.api.espn.com/v1/sports/news/50858715"
-            }
-          },
-          "app": {
-            "sportscenter": {
-              "href": "sportscenter://x-callback-url/showStory?uid=50858715"
-            }
-          },
-          "mobile": {
-            "href": "http://m.espn.go.com/nba/story?storyId=50858715"
-          },
-          "web": {
-            "href": "https://www.espn.com/nba/story/_/id/50858715/sources-lebron-expected-remove-backing-youth-circuit"
-          }
-        },
-        "premium": false
-      },
-      {
         "id": 50028196,
         "nowId": "1-50028196",
         "contentKey": "50028196-1-6-1",
@@ -4612,9 +4081,19 @@
         "type": "Story",
         "headline": "NBA buzz: Latest on trades, news, roster moves and intel for the 2026-27 season",
         "description": "We have the latest NBA trade news, rumblings and analysis from ESPN's insiders, with daily updates until the Feb. 11 deadline.",
-        "lastModified": "2026-12-22T16:45:01Z",
-        "published": "2026-12-22T16:45:01Z",
+        "lastModified": "2026-12-23T15:26:40Z",
+        "published": "2026-12-23T15:26:40Z",
         "images": [
+          {
+            "dataSourceIdentifier": "7b2a8f1b0f189",
+            "id": 50861938,
+            "type": "header",
+            "name": "Bucks\n [608x342]",
+            "credit": "Photo by Melissa Majchrzak/NBAE via Getty Images",
+            "height": 342,
+            "width": 608,
+            "url": "https://a.espncdn.com/photo/2026/1222/r1763420_608x342_16-9.jpg"
+          },
           {
             "dataSourceIdentifier": "f4b4070a5e752",
             "id": 50805824,
@@ -4657,17 +4136,6 @@
             "height": 342,
             "width": 608,
             "url": "https://a.espncdn.com/photo/2025/0429/r1485671_608x342_16-9.jpg"
-          },
-          {
-            "dataSourceIdentifier": "ac708badefb99",
-            "id": 50458103,
-            "type": "header",
-            "name": "Golden State Warriors guard Stephen Curry (30) holds his side while dribbling the ball as Houston Rockets guard Fred Vanvleet (5) defends photodesk [1296x729]",
-            "caption": "Stephen Curry left Wednesday's loss to the Houston Rockets with what was later diagnosed as an oblique abdominal tear. He will miss at least seven games over the next two weeks until he is re-evaluated. Said coach Steve Kerr: \"Concern is high.\"",
-            "credit": "Troy Taormina/Imagn Images",
-            "height": 729,
-            "width": 1296,
-            "url": "https://a.espncdn.com/photo/2026/1112/r1744663_1296x729_16-9.jpg"
           },
           {
             "type": "Media",
@@ -4771,26 +4239,26 @@
         "premium": false
       },
       {
-        "id": 50857243,
-        "nowId": "1-50857243",
-        "contentKey": "50857243-1-5-1",
-        "dataSourceIdentifier": "2e2d2d471a353",
-        "type": "HeadlineNews",
-        "headline": "Aaron Gordon 'caught off guard' by trade to Clippers; Rui Hachimura scores 23",
-        "description": "Rui Hachimura scored 23 points as the Nuggets rolled to a 126-88 win over the Clippers, as Aaron Gordon made his post-trade debut with LA.",
-        "lastModified": "2026-12-22T14:55:43Z",
-        "published": "2026-12-22T14:55:43Z",
+        "id": 50862918,
+        "nowId": "1-50862918",
+        "contentKey": "50862918-1-6-1",
+        "dataSourceIdentifier": "8ce5b96e39ae1",
+        "type": "Story",
+        "headline": "LA Clippers turn fans' old jerseys into thousands of holiday stockings",
+        "description": "The LA Clippers created over 5,000 holiday stockings out of old jerseys that fans turned in at two games this season.",
+        "lastModified": "2026-12-23T14:05:16Z",
+        "published": "2026-12-23T14:05:16Z",
         "images": [
           {
-            "dataSourceIdentifier": "9589bbfdda95a",
-            "id": 50857441,
+            "dataSourceIdentifier": "d87cee78efc07",
+            "id": 50862811,
             "type": "header",
-            "name": "Rui Hachimura - Aaron Gordon [600x400]",
-            "caption": "After swapping teams in a trade last week, new Nuggets forward Rui Hachimura blocks a shot by Aaron Gordon, making his debut with the Clippers, in Denver's win Monday.",
-            "credit": "AP Photo/Kyusung Gong",
-            "height": 400,
-            "width": 600,
-            "url": "https://a.espncdn.com/photo/2026/1222/r1763196_600x400_3-2.jpg"
+            "name": "clippers stockings [608x342]",
+            "caption": "The Clippers first handed out the stockings at Kia Forum's tree lighting event.",
+            "credit": "LA Clippers",
+            "height": 342,
+            "width": 608,
+            "url": "https://a.espncdn.com/photo/2026/1223/r1763464_2_608x342_16-9.jpg"
           },
           {
             "type": "Media",
@@ -4856,132 +4324,67 @@
             }
           },
           {
-            "id": 4502,
-            "type": "team",
-            "uid": "s:40~l:46~t:7",
-            "guid": "c4aceb39-0eb9-a30b-1120-9cb5b12b677a",
-            "description": "Denver Nuggets",
-            "sportId": 46,
-            "teamId": 7,
-            "team": {
-              "id": 7,
-              "description": "Denver Nuggets",
-              "abbreviation": "DEN",
-              "shortDisplayName": "Nuggets",
-              "links": {
-                "mobile": {
-                  "teams": {
-                    "href": "https://www.espn.com/nba/team/_/name/den/denver-nuggets"
-                  }
-                },
-                "web": {
-                  "teams": {
-                    "href": "https://www.espn.com/nba/team/_/name/den/denver-nuggets"
-                  }
-                }
-              }
-            }
-          },
-          {
-            "id": 128833,
-            "type": "athlete",
-            "uid": "s:40~l:46~a:3064290",
-            "guid": "d6c22a9f-fbe3-1566-e175-c86137d057a5",
-            "description": "Aaron Gordon",
-            "sportId": 46,
-            "athleteId": 3064290,
-            "athlete": {
-              "id": 3064290,
-              "description": "Aaron Gordon",
-              "links": {
-                "mobile": {
-                  "athletes": {
-                    "href": "https://www.espn.com/nba/player/_/id/3064290/aaron-gordon"
-                  }
-                },
-                "web": {
-                  "athletes": {
-                    "href": "https://www.espn.com/nba/player/_/id/3064290/aaron-gordon"
-                  }
-                }
-              }
-            }
-          },
-          {
-            "id": 384217,
-            "type": "athlete",
-            "uid": "s:40~l:46~a:4066648",
-            "guid": "40c1bcf6-675b-f217-f97c-1d628073f927",
-            "description": "Rui Hachimura",
-            "sportId": 46,
-            "athleteId": 4066648,
-            "athlete": {
-              "id": 4066648,
-              "description": "Rui Hachimura",
-              "links": {
-                "mobile": {
-                  "athletes": {
-                    "href": "https://www.espn.com/nba/player/_/id/4066648/rui-hachimura"
-                  }
-                },
-                "web": {
-                  "athletes": {
-                    "href": "https://www.espn.com/nba/player/_/id/4066648/rui-hachimura"
-                  }
-                }
-              }
+            "id": 696224,
+            "type": "contributor",
+            "guid": "a64fe5e2-0d9e-3aa3-8dd1-89b39e7d3d95",
+            "description": "Anthony Gharib",
+            "slug": "anthony-gharib",
+            "contributor": {
+              "id": 3959,
+              "description": "Anthony Gharib"
             }
           }
         ],
+        "byline": "Anthony Gharib",
         "links": {
           "api": {
             "self": {
-              "href": "https://content.core.api.espn.com/v1/sports/news/50857243"
+              "href": "https://content.core.api.espn.com/v1/sports/news/50862918"
             }
           },
           "app": {
             "sportscenter": {
-              "href": "sportscenter://x-callback-url/showStory?uid=50857243"
+              "href": "sportscenter://x-callback-url/showStory?uid=50862918"
             }
           },
           "mobile": {
-            "href": "http://m.espn.go.com/nba/story?storyId=50857243"
+            "href": "http://m.espn.go.com/nba/story?storyId=50862918"
           },
           "web": {
-            "href": "https://www.espn.com/nba/story/_/id/50857243/aaron-gordon-caught-guard-trade-clippers"
+            "href": "https://www.espn.com/nba/story/_/id/50862918/la-clippers-old-jerseys-holiday-stockings"
           }
         },
         "premium": false
       },
       {
-        "id": 50851057,
-        "nowId": "1-50851057",
-        "contentKey": "50851057-1-6-1",
-        "dataSourceIdentifier": "f9c92d9940adf",
+        "id": 50861617,
+        "nowId": "1-50861617",
+        "contentKey": "50861617-1-6-1",
+        "dataSourceIdentifier": "5d424e662bf8e",
         "type": "Story",
-        "headline": "NBA All-Value Team: 15 players wildly outperforming their deals",
-        "description": "Bobby Marks selects a roster made exclusively of players producing far beyond their contract numbers.",
-        "lastModified": "2026-12-22T15:39:07Z",
-        "published": "2026-12-22T15:39:07Z",
+        "headline": "NBA Power Rankings: The holiday wish list for every team",
+        "description": "What does your favorite team have on its wish list this holiday season? Our NBA Insiders cover it in this week's Power Rankings.",
+        "lastModified": "2026-12-23T12:16:27Z",
+        "published": "2026-12-23T12:16:27Z",
         "images": [
           {
-            "dataSourceIdentifier": "fbffd7e339001",
-            "id": 50364846,
+            "dataSourceIdentifier": "0349a6249a261",
+            "id": 50861810,
             "type": "header",
-            "name": "Luka Doncic [1296x729]",
-            "caption": "Luka Doncic dribbles the ball vs. Miami Heat at Crypto.Com Arena in Los Angeles, California, on Nov. 2, 2026.",
-            "credit": "Adam Pantozzi/NBAE via Getty Images",
-            "height": 729,
-            "width": 1296,
-            "url": "https://a.espncdn.com/photo/2026/1103/r1740355_1296x729_16-9.jpg"
+            "name": "NBA Power Rankings 12-23 [608x342]",
+            "alt": "NBA Power Rankings 12-23",
+            "credit": "ESPN Illustration",
+            "height": 342,
+            "width": 608,
+            "url": "https://a.espncdn.com/photo/2026/1222/nba_power_rankings_26_12_23_16x9_608x342.jpg"
           },
           {
             "type": "Media",
-            "name": "Klay Thompson makes 3,000th 3 to become 3rd player in NBA history to reach mark",
-            "caption": "Klay Thompson makes 3,000th 3 to become 3rd player in NBA history to reach mark ",
+            "name": "Stephen A.: Knicks spent too much time celebrating instead of preparing",
+            "caption": "Stephen A.: Knicks spent too much time celebrating instead of preparing ",
             "height": 324,
             "width": 576,
-            "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1221/ss_20261221_222833275_38027911355/ss_20261221_222833275_38027911355.jpg"
+            "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1222/ss_20261222_111511291_3803158680/ss_20261222_111511291_3803158680.jpg"
           }
         ],
         "categories": [
@@ -5012,244 +4415,54 @@
             }
           },
           {
-            "id": 30935,
-            "type": "league",
-            "guid": "fb228df5-8327-43d2-8397-22138f9bbf47",
-            "description": "NBA Draft",
-            "sportId": 0,
-            "leagueId": 3380,
-            "league": {
-              "id": 3380,
-              "description": "NBA Draft"
-            }
-          },
-          {
-            "id": 186377,
-            "type": "topic",
-            "guid": "ed07e700-de42-54a7-801c-285e65560e82",
-            "description": "nba free agency",
-            "sportId": 0,
-            "topicId": 677
-          },
-          {
-            "id": 343502,
-            "type": "topic",
-            "guid": "128bbd3d-8775-0ab1-e970-30664ab9d3e2",
-            "description": "nba trade deadline",
-            "sportId": 0,
-            "topicId": 717
-          },
-          {
-            "id": 4630,
+            "id": 4358,
             "type": "team",
-            "uid": "s:40~l:46~t:13",
-            "guid": "2876e98b-b9bc-2920-4319-46e6943f8be4",
-            "description": "Los Angeles Lakers",
+            "uid": "s:40~l:46~t:1",
+            "guid": "15096a54-f015-c987-5ec8-55afedf6272f",
+            "description": "Atlanta Hawks",
             "sportId": 46,
-            "teamId": 13,
+            "teamId": 1,
             "team": {
-              "id": 13,
-              "description": "Los Angeles Lakers",
-              "abbreviation": "LAL",
-              "shortDisplayName": "Lakers",
+              "id": 1,
+              "description": "Atlanta Hawks",
+              "abbreviation": "ATL",
+              "shortDisplayName": "Hawks",
               "links": {
                 "mobile": {
                   "teams": {
-                    "href": "https://www.espn.com/nba/team/_/name/lal/los-angeles-lakers"
+                    "href": "https://www.espn.com/nba/team/_/name/atl/atlanta-hawks"
                   }
                 },
                 "web": {
                   "teams": {
-                    "href": "https://www.espn.com/nba/team/_/name/lal/los-angeles-lakers"
+                    "href": "https://www.espn.com/nba/team/_/name/atl/atlanta-hawks"
                   }
                 }
               }
             }
           },
           {
-            "id": 4584,
+            "id": 4245,
             "type": "team",
-            "uid": "s:40~l:46~t:29",
-            "guid": "af5d4942-aeb5-2d07-2a8a-f70b54617e51",
-            "description": "Memphis Grizzlies",
+            "uid": "s:40~l:46~t:2",
+            "guid": "2ca761df-5f60-b2e9-22ed-e099c46d889b",
+            "description": "Boston Celtics",
             "sportId": 46,
-            "teamId": 29,
+            "teamId": 2,
             "team": {
-              "id": 29,
-              "description": "Memphis Grizzlies",
-              "abbreviation": "MEM",
-              "shortDisplayName": "Grizzlies",
+              "id": 2,
+              "description": "Boston Celtics",
+              "abbreviation": "BOS",
+              "shortDisplayName": "Celtics",
               "links": {
                 "mobile": {
                   "teams": {
-                    "href": "https://www.espn.com/nba/team/_/name/mem/memphis-grizzlies"
+                    "href": "https://www.espn.com/nba/team/_/name/bos/boston-celtics"
                   }
                 },
                 "web": {
                   "teams": {
-                    "href": "https://www.espn.com/nba/team/_/name/mem/memphis-grizzlies"
-                  }
-                }
-              }
-            }
-          },
-          {
-            "id": 4659,
-            "type": "team",
-            "uid": "s:40~l:46~t:22",
-            "guid": "ed294c02-3c44-db14-9e06-1b4e8cff9558",
-            "description": "Portland Trail Blazers",
-            "sportId": 46,
-            "teamId": 22,
-            "team": {
-              "id": 22,
-              "description": "Portland Trail Blazers",
-              "abbreviation": "POR",
-              "shortDisplayName": "Trail Blazers",
-              "links": {
-                "mobile": {
-                  "teams": {
-                    "href": "https://www.espn.com/nba/team/_/name/por/portland-trail-blazers"
-                  }
-                },
-                "web": {
-                  "teams": {
-                    "href": "https://www.espn.com/nba/team/_/name/por/portland-trail-blazers"
-                  }
-                }
-              }
-            }
-          },
-          {
-            "id": 4323,
-            "type": "team",
-            "uid": "s:40~l:46~t:20",
-            "guid": "ca1685ed-b799-53e4-7924-e58ea6eb8f3a",
-            "description": "Philadelphia 76ers",
-            "sportId": 46,
-            "teamId": 20,
-            "team": {
-              "id": 20,
-              "description": "Philadelphia 76ers",
-              "abbreviation": "PHI",
-              "shortDisplayName": "76ers",
-              "links": {
-                "mobile": {
-                  "teams": {
-                    "href": "https://www.espn.com/nba/team/_/name/phi/philadelphia-76ers"
-                  }
-                },
-                "web": {
-                  "teams": {
-                    "href": "https://www.espn.com/nba/team/_/name/phi/philadelphia-76ers"
-                  }
-                }
-              }
-            }
-          },
-          {
-            "id": 4392,
-            "type": "team",
-            "uid": "s:40~l:46~t:4",
-            "guid": "e588ccf1-ba03-ea43-c34c-9a9c8d1895ca",
-            "description": "Chicago Bulls",
-            "sportId": 46,
-            "teamId": 4,
-            "team": {
-              "id": 4,
-              "description": "Chicago Bulls",
-              "abbreviation": "CHI",
-              "shortDisplayName": "Bulls",
-              "links": {
-                "mobile": {
-                  "teams": {
-                    "href": "https://www.espn.com/nba/team/_/name/chi/chicago-bulls"
-                  }
-                },
-                "web": {
-                  "teams": {
-                    "href": "https://www.espn.com/nba/team/_/name/chi/chicago-bulls"
-                  }
-                }
-              }
-            }
-          },
-          {
-            "id": 4533,
-            "type": "team",
-            "uid": "s:40~l:46~t:16",
-            "guid": "13f727cb-254d-b484-a337-93fcc0047add",
-            "description": "Minnesota Timberwolves",
-            "sportId": 46,
-            "teamId": 16,
-            "team": {
-              "id": 16,
-              "description": "Minnesota Timberwolves",
-              "abbreviation": "MIN",
-              "shortDisplayName": "Timberwolves",
-              "links": {
-                "mobile": {
-                  "teams": {
-                    "href": "https://www.espn.com/nba/team/_/name/min/minnesota-timberwolves"
-                  }
-                },
-                "web": {
-                  "teams": {
-                    "href": "https://www.espn.com/nba/team/_/name/min/minnesota-timberwolves"
-                  }
-                }
-              }
-            }
-          },
-          {
-            "id": 4422,
-            "type": "team",
-            "uid": "s:40~l:46~t:8",
-            "guid": "4e096981-dc02-51d0-3dcd-2468fcc1e22d",
-            "description": "Detroit Pistons",
-            "sportId": 46,
-            "teamId": 8,
-            "team": {
-              "id": 8,
-              "description": "Detroit Pistons",
-              "abbreviation": "DET",
-              "shortDisplayName": "Pistons",
-              "links": {
-                "mobile": {
-                  "teams": {
-                    "href": "https://www.espn.com/nba/team/_/name/det/detroit-pistons"
-                  }
-                },
-                "web": {
-                  "teams": {
-                    "href": "https://www.espn.com/nba/team/_/name/det/detroit-pistons"
-                  }
-                }
-              }
-            }
-          },
-          {
-            "id": 4644,
-            "type": "team",
-            "uid": "s:40~l:46~t:21",
-            "guid": "c6eade89-5971-0e84-8ccb-cd91482b2b50",
-            "description": "Phoenix Suns",
-            "sportId": 46,
-            "teamId": 21,
-            "team": {
-              "id": 21,
-              "description": "Phoenix Suns",
-              "abbreviation": "PHX",
-              "shortDisplayName": "Suns",
-              "links": {
-                "mobile": {
-                  "teams": {
-                    "href": "https://www.espn.com/nba/team/_/name/phx/phoenix-suns"
-                  }
-                },
-                "web": {
-                  "teams": {
-                    "href": "https://www.espn.com/nba/team/_/name/phx/phoenix-suns"
+                    "href": "https://www.espn.com/nba/team/_/name/bos/boston-celtics"
                   }
                 }
               }
@@ -5283,27 +4496,540 @@
             }
           },
           {
-            "id": 4600,
+            "id": 4323,
             "type": "team",
-            "uid": "s:40~l:46~t:9",
-            "guid": "77a8546f-24bf-a333-8161-bf9f75396c49",
-            "description": "Golden State Warriors",
+            "uid": "s:40~l:46~t:20",
+            "guid": "ca1685ed-b799-53e4-7924-e58ea6eb8f3a",
+            "description": "Philadelphia 76ers",
             "sportId": 46,
-            "teamId": 9,
+            "teamId": 20,
             "team": {
-              "id": 9,
-              "description": "Golden State Warriors",
-              "abbreviation": "GS",
-              "shortDisplayName": "Warriors",
+              "id": 20,
+              "description": "Philadelphia 76ers",
+              "abbreviation": "PHI",
+              "shortDisplayName": "76ers",
               "links": {
                 "mobile": {
                   "teams": {
-                    "href": "https://www.espn.com/nba/team/_/name/gs/golden-state-warriors"
+                    "href": "https://www.espn.com/nba/team/_/name/phi/philadelphia-76ers"
                   }
                 },
                 "web": {
                   "teams": {
-                    "href": "https://www.espn.com/nba/team/_/name/gs/golden-state-warriors"
+                    "href": "https://www.espn.com/nba/team/_/name/phi/philadelphia-76ers"
+                  }
+                }
+              }
+            }
+          },
+          {
+            "id": 4422,
+            "type": "team",
+            "uid": "s:40~l:46~t:8",
+            "guid": "4e096981-dc02-51d0-3dcd-2468fcc1e22d",
+            "description": "Detroit Pistons",
+            "sportId": 46,
+            "teamId": 8,
+            "team": {
+              "id": 8,
+              "description": "Detroit Pistons",
+              "abbreviation": "DET",
+              "shortDisplayName": "Pistons",
+              "links": {
+                "mobile": {
+                  "teams": {
+                    "href": "https://www.espn.com/nba/team/_/name/det/detroit-pistons"
+                  }
+                },
+                "web": {
+                  "teams": {
+                    "href": "https://www.espn.com/nba/team/_/name/det/detroit-pistons"
+                  }
+                }
+              }
+            }
+          },
+          {
+            "id": 4309,
+            "type": "team",
+            "uid": "s:40~l:46~t:19",
+            "guid": "74c23102-8c27-c8e6-ec1b-8a8fd4d42554",
+            "description": "Orlando Magic",
+            "sportId": 46,
+            "teamId": 19,
+            "team": {
+              "id": 19,
+              "description": "Orlando Magic",
+              "abbreviation": "ORL",
+              "shortDisplayName": "Magic",
+              "links": {
+                "mobile": {
+                  "teams": {
+                    "href": "https://www.espn.com/nba/team/_/name/orl/orlando-magic"
+                  }
+                },
+                "web": {
+                  "teams": {
+                    "href": "https://www.espn.com/nba/team/_/name/orl/orlando-magic"
+                  }
+                }
+              }
+            }
+          },
+          {
+            "id": 4293,
+            "type": "team",
+            "uid": "s:40~l:46~t:18",
+            "guid": "61719eb2-11c3-4e3d-90c3-0a1319fd850b",
+            "description": "New York Knicks",
+            "sportId": 46,
+            "teamId": 18,
+            "team": {
+              "id": 18,
+              "description": "New York Knicks",
+              "abbreviation": "NY",
+              "shortDisplayName": "Knicks",
+              "links": {
+                "mobile": {
+                  "teams": {
+                    "href": "https://www.espn.com/nba/team/_/name/ny/new-york-knicks"
+                  }
+                },
+                "web": {
+                  "teams": {
+                    "href": "https://www.espn.com/nba/team/_/name/ny/new-york-knicks"
+                  }
+                }
+              }
+            }
+          },
+          {
+            "id": 4408,
+            "type": "team",
+            "uid": "s:40~l:46~t:5",
+            "guid": "ec79ad1f-e6d2-7762-a2db-7fe97d35126b",
+            "description": "Cleveland Cavaliers",
+            "sportId": 46,
+            "teamId": 5,
+            "team": {
+              "id": 5,
+              "description": "Cleveland Cavaliers",
+              "abbreviation": "CLE",
+              "shortDisplayName": "Cavaliers",
+              "links": {
+                "mobile": {
+                  "teams": {
+                    "href": "https://www.espn.com/nba/team/_/name/cle/cleveland-cavaliers"
+                  }
+                },
+                "web": {
+                  "teams": {
+                    "href": "https://www.espn.com/nba/team/_/name/cle/cleveland-cavaliers"
+                  }
+                }
+              }
+            }
+          },
+          {
+            "id": 4469,
+            "type": "team",
+            "uid": "s:40~l:46~t:28",
+            "guid": "5a9c33b8-63fd-ff34-a833-925fe89320a6",
+            "description": "Toronto Raptors",
+            "sportId": 46,
+            "teamId": 28,
+            "team": {
+              "id": 28,
+              "description": "Toronto Raptors",
+              "abbreviation": "TOR",
+              "shortDisplayName": "Raptors",
+              "links": {
+                "mobile": {
+                  "teams": {
+                    "href": "https://www.espn.com/nba/team/_/name/tor/toronto-raptors"
+                  }
+                },
+                "web": {
+                  "teams": {
+                    "href": "https://www.espn.com/nba/team/_/name/tor/toronto-raptors"
+                  }
+                }
+              }
+            }
+          },
+          {
+            "id": 4392,
+            "type": "team",
+            "uid": "s:40~l:46~t:4",
+            "guid": "e588ccf1-ba03-ea43-c34c-9a9c8d1895ca",
+            "description": "Chicago Bulls",
+            "sportId": 46,
+            "teamId": 4,
+            "team": {
+              "id": 4,
+              "description": "Chicago Bulls",
+              "abbreviation": "CHI",
+              "shortDisplayName": "Bulls",
+              "links": {
+                "mobile": {
+                  "teams": {
+                    "href": "https://www.espn.com/nba/team/_/name/chi/chicago-bulls"
+                  }
+                },
+                "web": {
+                  "teams": {
+                    "href": "https://www.espn.com/nba/team/_/name/chi/chicago-bulls"
+                  }
+                }
+              }
+            }
+          },
+          {
+            "id": 4438,
+            "type": "team",
+            "uid": "s:40~l:46~t:11",
+            "guid": "547fc042-3e02-4795-9637-9ab84322b625",
+            "description": "Indiana Pacers",
+            "sportId": 46,
+            "teamId": 11,
+            "team": {
+              "id": 11,
+              "description": "Indiana Pacers",
+              "abbreviation": "IND",
+              "shortDisplayName": "Pacers",
+              "links": {
+                "mobile": {
+                  "teams": {
+                    "href": "https://www.espn.com/nba/team/_/name/ind/indiana-pacers"
+                  }
+                },
+                "web": {
+                  "teams": {
+                    "href": "https://www.espn.com/nba/team/_/name/ind/indiana-pacers"
+                  }
+                }
+              }
+            }
+          },
+          {
+            "id": 104965,
+            "type": "team",
+            "uid": "s:40~l:46~t:17",
+            "guid": "926db769-d35e-e282-9d7e-a05001d774ab",
+            "description": "Brooklyn Nets",
+            "sportId": 46,
+            "teamId": 17,
+            "team": {
+              "id": 17,
+              "description": "Brooklyn Nets",
+              "abbreviation": "BKN",
+              "shortDisplayName": "Nets",
+              "links": {
+                "mobile": {
+                  "teams": {
+                    "href": "https://www.espn.com/nba/team/_/name/bkn/brooklyn-nets"
+                  }
+                },
+                "web": {
+                  "teams": {
+                    "href": "https://www.espn.com/nba/team/_/name/bkn/brooklyn-nets"
+                  }
+                }
+              }
+            }
+          },
+          {
+            "id": 4339,
+            "type": "team",
+            "uid": "s:40~l:46~t:27",
+            "guid": "64d73af6-b8ec-e213-87e8-a4eab3a692e7",
+            "description": "Washington Wizards",
+            "sportId": 46,
+            "teamId": 27,
+            "team": {
+              "id": 27,
+              "description": "Washington Wizards",
+              "abbreviation": "WSH",
+              "shortDisplayName": "Wizards",
+              "links": {
+                "mobile": {
+                  "teams": {
+                    "href": "https://www.espn.com/nba/team/_/name/wsh/washington-wizards"
+                  }
+                },
+                "web": {
+                  "teams": {
+                    "href": "https://www.espn.com/nba/team/_/name/wsh/washington-wizards"
+                  }
+                }
+              }
+            }
+          },
+          {
+            "id": 127884,
+            "type": "team",
+            "uid": "s:40~l:46~t:30",
+            "guid": "377633c2-0dd1-91a1-83c0-9ed2d0c00ea1",
+            "description": "Charlotte Hornets",
+            "sportId": 46,
+            "teamId": 30,
+            "team": {
+              "id": 30,
+              "description": "Charlotte Hornets",
+              "abbreviation": "CHA",
+              "shortDisplayName": "Hornets",
+              "links": {
+                "mobile": {
+                  "teams": {
+                    "href": "https://www.espn.com/nba/team/_/name/cha/charlotte-hornets"
+                  }
+                },
+                "web": {
+                  "teams": {
+                    "href": "https://www.espn.com/nba/team/_/name/cha/charlotte-hornets"
+                  }
+                }
+              }
+            }
+          },
+          {
+            "id": 4453,
+            "type": "team",
+            "uid": "s:40~l:46~t:15",
+            "guid": "f59bbabc-eedb-9ad2-c5dd-9bcd9f450a2f",
+            "description": "Milwaukee Bucks",
+            "sportId": 46,
+            "teamId": 15,
+            "team": {
+              "id": 15,
+              "description": "Milwaukee Bucks",
+              "abbreviation": "MIL",
+              "shortDisplayName": "Bucks",
+              "links": {
+                "mobile": {
+                  "teams": {
+                    "href": "https://www.espn.com/nba/team/_/name/mil/milwaukee-bucks"
+                  }
+                },
+                "web": {
+                  "teams": {
+                    "href": "https://www.espn.com/nba/team/_/name/mil/milwaukee-bucks"
+                  }
+                }
+              }
+            }
+          },
+          {
+            "id": 4548,
+            "type": "team",
+            "uid": "s:40~l:46~t:24",
+            "guid": "8aef8547-32f5-0943-a1de-e734567674cc",
+            "description": "San Antonio Spurs",
+            "sportId": 46,
+            "teamId": 24,
+            "team": {
+              "id": 24,
+              "description": "San Antonio Spurs",
+              "abbreviation": "SA",
+              "shortDisplayName": "Spurs",
+              "links": {
+                "mobile": {
+                  "teams": {
+                    "href": "https://www.espn.com/nba/team/_/name/sa/san-antonio-spurs"
+                  }
+                },
+                "web": {
+                  "teams": {
+                    "href": "https://www.espn.com/nba/team/_/name/sa/san-antonio-spurs"
+                  }
+                }
+              }
+            }
+          },
+          {
+            "id": 4630,
+            "type": "team",
+            "uid": "s:40~l:46~t:13",
+            "guid": "2876e98b-b9bc-2920-4319-46e6943f8be4",
+            "description": "Los Angeles Lakers",
+            "sportId": 46,
+            "teamId": 13,
+            "team": {
+              "id": 13,
+              "description": "Los Angeles Lakers",
+              "abbreviation": "LAL",
+              "shortDisplayName": "Lakers",
+              "links": {
+                "mobile": {
+                  "teams": {
+                    "href": "https://www.espn.com/nba/team/_/name/lal/los-angeles-lakers"
+                  }
+                },
+                "web": {
+                  "teams": {
+                    "href": "https://www.espn.com/nba/team/_/name/lal/los-angeles-lakers"
+                  }
+                }
+              }
+            }
+          },
+          {
+            "id": 4517,
+            "type": "team",
+            "uid": "s:40~l:46~t:10",
+            "guid": "78113ad4-1ac7-0c04-dada-388a6ff4e15e",
+            "description": "Houston Rockets",
+            "sportId": 46,
+            "teamId": 10,
+            "team": {
+              "id": 10,
+              "description": "Houston Rockets",
+              "abbreviation": "HOU",
+              "shortDisplayName": "Rockets",
+              "links": {
+                "mobile": {
+                  "teams": {
+                    "href": "https://www.espn.com/nba/team/_/name/hou/houston-rockets"
+                  }
+                },
+                "web": {
+                  "teams": {
+                    "href": "https://www.espn.com/nba/team/_/name/hou/houston-rockets"
+                  }
+                }
+              }
+            }
+          },
+          {
+            "id": 4533,
+            "type": "team",
+            "uid": "s:40~l:46~t:16",
+            "guid": "13f727cb-254d-b484-a337-93fcc0047add",
+            "description": "Minnesota Timberwolves",
+            "sportId": 46,
+            "teamId": 16,
+            "team": {
+              "id": 16,
+              "description": "Minnesota Timberwolves",
+              "abbreviation": "MIN",
+              "shortDisplayName": "Timberwolves",
+              "links": {
+                "mobile": {
+                  "teams": {
+                    "href": "https://www.espn.com/nba/team/_/name/min/minnesota-timberwolves"
+                  }
+                },
+                "web": {
+                  "teams": {
+                    "href": "https://www.espn.com/nba/team/_/name/min/minnesota-timberwolves"
+                  }
+                }
+              }
+            }
+          },
+          {
+            "id": 4584,
+            "type": "team",
+            "uid": "s:40~l:46~t:29",
+            "guid": "af5d4942-aeb5-2d07-2a8a-f70b54617e51",
+            "description": "Memphis Grizzlies",
+            "sportId": 46,
+            "teamId": 29,
+            "team": {
+              "id": 29,
+              "description": "Memphis Grizzlies",
+              "abbreviation": "MEM",
+              "shortDisplayName": "Grizzlies",
+              "links": {
+                "mobile": {
+                  "teams": {
+                    "href": "https://www.espn.com/nba/team/_/name/mem/memphis-grizzlies"
+                  }
+                },
+                "web": {
+                  "teams": {
+                    "href": "https://www.espn.com/nba/team/_/name/mem/memphis-grizzlies"
+                  }
+                }
+              }
+            }
+          },
+          {
+            "id": 4485,
+            "type": "team",
+            "uid": "s:40~l:46~t:6",
+            "guid": "f00d1f4e-4ce6-d581-466c-5b52531cf7ad",
+            "description": "Dallas Mavericks",
+            "sportId": 46,
+            "teamId": 6,
+            "team": {
+              "id": 6,
+              "description": "Dallas Mavericks",
+              "abbreviation": "DAL",
+              "shortDisplayName": "Mavericks",
+              "links": {
+                "mobile": {
+                  "teams": {
+                    "href": "https://www.espn.com/nba/team/_/name/dal/dallas-mavericks"
+                  }
+                },
+                "web": {
+                  "teams": {
+                    "href": "https://www.espn.com/nba/team/_/name/dal/dallas-mavericks"
+                  }
+                }
+              }
+            }
+          },
+          {
+            "id": 4659,
+            "type": "team",
+            "uid": "s:40~l:46~t:22",
+            "guid": "ed294c02-3c44-db14-9e06-1b4e8cff9558",
+            "description": "Portland Trail Blazers",
+            "sportId": 46,
+            "teamId": 22,
+            "team": {
+              "id": 22,
+              "description": "Portland Trail Blazers",
+              "abbreviation": "POR",
+              "shortDisplayName": "Trail Blazers",
+              "links": {
+                "mobile": {
+                  "teams": {
+                    "href": "https://www.espn.com/nba/team/_/name/por/portland-trail-blazers"
+                  }
+                },
+                "web": {
+                  "teams": {
+                    "href": "https://www.espn.com/nba/team/_/name/por/portland-trail-blazers"
+                  }
+                }
+              }
+            }
+          },
+          {
+            "id": 4502,
+            "type": "team",
+            "uid": "s:40~l:46~t:7",
+            "guid": "c4aceb39-0eb9-a30b-1120-9cb5b12b677a",
+            "description": "Denver Nuggets",
+            "sportId": 46,
+            "teamId": 7,
+            "team": {
+              "id": 7,
+              "description": "Denver Nuggets",
+              "abbreviation": "DEN",
+              "shortDisplayName": "Nuggets",
+              "links": {
+                "mobile": {
+                  "teams": {
+                    "href": "https://www.espn.com/nba/team/_/name/den/denver-nuggets"
+                  }
+                },
+                "web": {
+                  "teams": {
+                    "href": "https://www.espn.com/nba/team/_/name/den/denver-nuggets"
                   }
                 }
               }
@@ -5337,50 +5063,291 @@
             }
           },
           {
-            "id": 159574,
-            "type": "athlete",
-            "uid": "s:40~l:46~a:3945274",
-            "guid": "583794eb-0f38-9bbd-3e25-9dd33b7f83b8",
-            "description": "Luka Doncic",
+            "id": 4600,
+            "type": "team",
+            "uid": "s:40~l:46~t:9",
+            "guid": "77a8546f-24bf-a333-8161-bf9f75396c49",
+            "description": "Golden State Warriors",
             "sportId": 46,
-            "athleteId": 3945274,
-            "athlete": {
-              "id": 3945274,
-              "description": "Luka Doncic",
+            "teamId": 9,
+            "team": {
+              "id": 9,
+              "description": "Golden State Warriors",
+              "abbreviation": "GS",
+              "shortDisplayName": "Warriors",
               "links": {
                 "mobile": {
-                  "athletes": {
-                    "href": "https://www.espn.com/nba/player/_/id/3945274/luka-doncic"
+                  "teams": {
+                    "href": "https://www.espn.com/nba/team/_/name/gs/golden-state-warriors"
                   }
                 },
                 "web": {
-                  "athletes": {
-                    "href": "https://www.espn.com/nba/player/_/id/3945274/luka-doncic"
+                  "teams": {
+                    "href": "https://www.espn.com/nba/team/_/name/gs/golden-state-warriors"
                   }
                 }
               }
             }
           },
           {
-            "id": 457599,
-            "type": "athlete",
-            "uid": "s:40~l:46~a:4397189",
-            "guid": "458411c9-ee62-0ad5-75bb-07fbd4864609",
-            "description": "Jalen Smith",
+            "id": 4644,
+            "type": "team",
+            "uid": "s:40~l:46~t:21",
+            "guid": "c6eade89-5971-0e84-8ccb-cd91482b2b50",
+            "description": "Phoenix Suns",
             "sportId": 46,
-            "athleteId": 4397189,
-            "athlete": {
-              "id": 4397189,
-              "description": "Jalen Smith",
+            "teamId": 21,
+            "team": {
+              "id": 21,
+              "description": "Phoenix Suns",
+              "abbreviation": "PHX",
+              "shortDisplayName": "Suns",
               "links": {
                 "mobile": {
-                  "athletes": {
-                    "href": "https://www.espn.com/nba/player/_/id/4397189/jalen-smith"
+                  "teams": {
+                    "href": "https://www.espn.com/nba/team/_/name/phx/phoenix-suns"
                   }
                 },
                 "web": {
-                  "athletes": {
-                    "href": "https://www.espn.com/nba/player/_/id/4397189/jalen-smith"
+                  "teams": {
+                    "href": "https://www.espn.com/nba/team/_/name/phx/phoenix-suns"
+                  }
+                }
+              }
+            }
+          },
+          {
+            "id": 114922,
+            "type": "team",
+            "uid": "s:40~l:46~t:3",
+            "guid": "9461f397-7882-94c0-c18c-e89bdc9e570e",
+            "description": "New Orleans Pelicans",
+            "sportId": 46,
+            "teamId": 3,
+            "team": {
+              "id": 3,
+              "description": "New Orleans Pelicans",
+              "abbreviation": "NO",
+              "shortDisplayName": "Pelicans",
+              "links": {
+                "mobile": {
+                  "teams": {
+                    "href": "https://www.espn.com/nba/team/_/name/no/new-orleans-pelicans"
+                  }
+                },
+                "web": {
+                  "teams": {
+                    "href": "https://www.espn.com/nba/team/_/name/no/new-orleans-pelicans"
+                  }
+                }
+              }
+            }
+          },
+          {
+            "id": 4564,
+            "type": "team",
+            "uid": "s:40~l:46~t:26",
+            "guid": "77cea2fb-1388-b7c8-d171-2e72b3aecbfb",
+            "description": "Utah Jazz",
+            "sportId": 46,
+            "teamId": 26,
+            "team": {
+              "id": 26,
+              "description": "Utah Jazz",
+              "abbreviation": "UTAH",
+              "shortDisplayName": "Jazz",
+              "links": {
+                "mobile": {
+                  "teams": {
+                    "href": "https://www.espn.com/nba/team/_/name/utah/utah-jazz"
+                  }
+                },
+                "web": {
+                  "teams": {
+                    "href": "https://www.espn.com/nba/team/_/name/utah/utah-jazz"
+                  }
+                }
+              }
+            }
+          },
+          {
+            "id": 154798,
+            "type": "team",
+            "uid": "s:40~l:46~t:12",
+            "guid": "083a58a6-b849-3501-e67b-059290d12295",
+            "description": "LA Clippers",
+            "sportId": 46,
+            "teamId": 12,
+            "team": {
+              "id": 12,
+              "description": "LA Clippers",
+              "abbreviation": "LAC",
+              "shortDisplayName": "Clippers",
+              "links": {
+                "mobile": {
+                  "teams": {
+                    "href": "https://www.espn.com/nba/team/_/name/lac/la-clippers"
+                  }
+                },
+                "web": {
+                  "teams": {
+                    "href": "https://www.espn.com/nba/team/_/name/lac/la-clippers"
+                  }
+                }
+              }
+            }
+          },
+          {
+            "id": 4676,
+            "type": "team",
+            "uid": "s:40~l:46~t:23",
+            "guid": "e266c4ea-9af3-1bd8-06fb-fd608fd30e26",
+            "description": "Sacramento Kings",
+            "sportId": 46,
+            "teamId": 23,
+            "team": {
+              "id": 23,
+              "description": "Sacramento Kings",
+              "abbreviation": "SAC",
+              "shortDisplayName": "Kings",
+              "links": {
+                "mobile": {
+                  "teams": {
+                    "href": "https://www.espn.com/nba/team/_/name/sac/sacramento-kings"
+                  }
+                },
+                "web": {
+                  "teams": {
+                    "href": "https://www.espn.com/nba/team/_/name/sac/sacramento-kings"
+                  }
+                }
+              }
+            }
+          },
+          {
+            "id": 701917,
+            "type": "contributor",
+            "guid": "11ff8a66-a3b9-356a-b8f3-cf3e50464120",
+            "description": "NBA Insiders",
+            "slug": "nba-insiders",
+            "contributor": {
+              "id": 2496,
+              "description": "NBA Insiders"
+            }
+          }
+        ],
+        "byline": "NBA Insiders",
+        "links": {
+          "api": {
+            "self": {
+              "href": "https://content.core.api.espn.com/v1/sports/news/50861617"
+            }
+          },
+          "app": {
+            "sportscenter": {
+              "href": "sportscenter://x-callback-url/showStory?uid=50861617"
+            }
+          },
+          "mobile": {
+            "href": "http://m.espn.go.com/nba/story?storyId=50861617"
+          },
+          "web": {
+            "href": "https://www.espn.com/nba/story/_/id/50861617/nba-power-rankings-holiday-wish-list-every-team"
+          }
+        },
+        "premium": false
+      },
+      {
+        "id": 50859833,
+        "nowId": "1-50859833",
+        "contentKey": "50859833-1-6-1",
+        "dataSourceIdentifier": "599affbae3b94",
+        "type": "Story",
+        "headline": "Why Philly embraced LeBron -- and how it compares to L.A.",
+        "description": "Philly's embrace of LeBron James has been immediate -- a stark contrast to his lukewarm relationship to L.A.",
+        "lastModified": "2026-12-23T12:22:15Z",
+        "published": "2026-12-23T12:22:15Z",
+        "images": [
+          {
+            "dataSourceIdentifier": "6ec903339f15d",
+            "id": 50859405,
+            "type": "header",
+            "name": "LeBron Philly lede [608x342]",
+            "caption": "LeBron James' $3.9M salary makes him the seventh-highest paid player on the Philadelphia 76ers. He is averaging 17.7 points per game on 51.2% shooting (40.1% from 3), 6.5 rebounds and a team-high 6.4 assists.",
+            "credit": "Mitchell Leff/Getty Images",
+            "height": 342,
+            "width": 608,
+            "url": "https://a.espncdn.com/photo/2026/1222/r1763281_608x342_16-9.jpg"
+          },
+          {
+            "dataSourceIdentifier": "55fdf9fc2e724",
+            "id": 50859511,
+            "type": "header",
+            "name": "King James Lakers [608x342]",
+            "caption": "James led the Los Angeles Lakers to six playoff appearances in eight seasons, including a title in 2020.",
+            "credit": "Mark J. Terrill/AP Photo",
+            "height": 342,
+            "width": 608,
+            "url": "https://a.espncdn.com/photo/2026/1222/r1763287_608x342_16-9.jpg"
+          },
+          {
+            "type": "Media",
+            "name": "LeBron becomes oldest player in 76ers history with a triple-double",
+            "caption": "LeBron becomes oldest player in 76ers history with a triple-double",
+            "height": 324,
+            "width": 576,
+            "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1125/29aad2ac15c9433b9c1994f58f4a2fc11183/29aad2ac15c9433b9c1994f58f4a2fc11183.jpg"
+          }
+        ],
+        "categories": [
+          {
+            "id": 9577,
+            "type": "league",
+            "uid": "s:40~l:46",
+            "guid": "7b3729c9-7f69-308a-bf8a-ee15a6aba154",
+            "description": "NBA",
+            "sportId": 46,
+            "leagueId": 46,
+            "league": {
+              "id": 46,
+              "description": "NBA",
+              "abbreviation": "NBA",
+              "links": {
+                "mobile": {
+                  "leagues": {
+                    "href": "https://www.espn.com/nba/"
+                  }
+                },
+                "web": {
+                  "leagues": {
+                    "href": "https://www.espn.com/nba/"
+                  }
+                }
+              }
+            }
+          },
+          {
+            "id": 4323,
+            "type": "team",
+            "uid": "s:40~l:46~t:20",
+            "guid": "ca1685ed-b799-53e4-7924-e58ea6eb8f3a",
+            "description": "Philadelphia 76ers",
+            "sportId": 46,
+            "teamId": 20,
+            "team": {
+              "id": 20,
+              "description": "Philadelphia 76ers",
+              "abbreviation": "PHI",
+              "shortDisplayName": "76ers",
+              "links": {
+                "mobile": {
+                  "teams": {
+                    "href": "https://www.espn.com/nba/team/_/name/phi/philadelphia-76ers"
+                  }
+                },
+                "web": {
+                  "teams": {
+                    "href": "https://www.espn.com/nba/team/_/name/phi/philadelphia-76ers"
                   }
                 }
               }
@@ -5412,1204 +5379,511 @@
             }
           },
           {
-            "id": 411368,
-            "type": "athlete",
-            "uid": "s:40~l:46~a:4433083",
-            "guid": "adb1658e-da77-38eb-8a8f-0e4b44a7b0ad",
-            "description": "Cam Spencer",
+            "id": 4630,
+            "type": "team",
+            "uid": "s:40~l:46~t:13",
+            "guid": "2876e98b-b9bc-2920-4319-46e6943f8be4",
+            "description": "Los Angeles Lakers",
             "sportId": 46,
-            "athleteId": 4433083,
-            "athlete": {
-              "id": 4433083,
-              "description": "Cam Spencer",
+            "teamId": 13,
+            "team": {
+              "id": 13,
+              "description": "Los Angeles Lakers",
+              "abbreviation": "LAL",
+              "shortDisplayName": "Lakers",
               "links": {
                 "mobile": {
-                  "athletes": {
-                    "href": "https://www.espn.com/nba/player/_/id/4433083/cam-spencer"
+                  "teams": {
+                    "href": "https://www.espn.com/nba/team/_/name/lal/los-angeles-lakers"
                   }
                 },
                 "web": {
-                  "athletes": {
-                    "href": "https://www.espn.com/nba/player/_/id/4433083/cam-spencer"
+                  "teams": {
+                    "href": "https://www.espn.com/nba/team/_/name/lal/los-angeles-lakers"
                   }
                 }
               }
             }
           },
           {
-            "id": 457719,
-            "type": "athlete",
-            "uid": "s:40~l:46~a:4683021",
-            "guid": "c025f56a-78ee-3e47-be5a-f962c1b58ffb",
-            "description": "Deni Avdija",
-            "sportId": 46,
-            "athleteId": 4683021,
-            "athlete": {
-              "id": 4683021,
-              "description": "Deni Avdija",
-              "links": {
-                "mobile": {
-                  "athletes": {
-                    "href": "https://www.espn.com/nba/player/_/id/4683021/deni-avdija"
-                  }
-                },
-                "web": {
-                  "athletes": {
-                    "href": "https://www.espn.com/nba/player/_/id/4683021/deni-avdija"
-                  }
-                }
-              }
-            }
-          },
-          {
-            "id": 492460,
-            "type": "athlete",
-            "uid": "s:40~l:46~a:4592492",
-            "guid": "16cd227a-e760-36eb-8664-f55aaef1a30f",
-            "description": "Bones Hyland",
-            "sportId": 46,
-            "athleteId": 4592492,
-            "athlete": {
-              "id": 4592492,
-              "description": "Bones Hyland",
-              "links": {
-                "mobile": {
-                  "athletes": {
-                    "href": "https://www.espn.com/nba/player/_/id/4592492/bones-hyland"
-                  }
-                },
-                "web": {
-                  "athletes": {
-                    "href": "https://www.espn.com/nba/player/_/id/4592492/bones-hyland"
-                  }
-                }
-              }
-            }
-          },
-          {
-            "id": 570517,
-            "type": "athlete",
-            "uid": "s:40~l:46~a:5107199",
-            "guid": "6f2883eb-76f2-35e1-99b8-3f2a234ba41e",
-            "description": "Daniss Jenkins",
-            "sportId": 46,
-            "athleteId": 5107199,
-            "athlete": {
-              "id": 5107199,
-              "description": "Daniss Jenkins",
-              "links": {
-                "mobile": {
-                  "athletes": {
-                    "href": "https://www.espn.com/nba/player/_/id/5107199/daniss-jenkins"
-                  }
-                },
-                "web": {
-                  "athletes": {
-                    "href": "https://www.espn.com/nba/player/_/id/5107199/daniss-jenkins"
-                  }
-                }
-              }
-            }
-          },
-          {
-            "id": 503137,
-            "type": "athlete",
-            "uid": "s:40~l:46~a:4278402",
-            "guid": "0bd90eae-7fa2-1afb-904f-535595216bb3",
-            "description": "Jordan Goodwin",
-            "sportId": 46,
-            "athleteId": 4278402,
-            "athlete": {
-              "id": 4278402,
-              "description": "Jordan Goodwin",
-              "links": {
-                "mobile": {
-                  "athletes": {
-                    "href": "https://www.espn.com/nba/player/_/id/4278402/jordan-goodwin"
-                  }
-                },
-                "web": {
-                  "athletes": {
-                    "href": "https://www.espn.com/nba/player/_/id/4278402/jordan-goodwin"
-                  }
-                }
-              }
-            }
-          },
-          {
-            "id": 457872,
-            "type": "athlete",
-            "uid": "s:40~l:46~a:4395702",
-            "guid": "df47e397-5af2-42fa-965a-0574219eec8d",
-            "description": "Isaiah Joe",
-            "sportId": 46,
-            "athleteId": 4395702,
-            "athlete": {
-              "id": 4395702,
-              "description": "Isaiah Joe",
-              "links": {
-                "mobile": {
-                  "athletes": {
-                    "href": "https://www.espn.com/nba/player/_/id/4395702/isaiah-joe"
-                  }
-                },
-                "web": {
-                  "athletes": {
-                    "href": "https://www.espn.com/nba/player/_/id/4395702/isaiah-joe"
-                  }
-                }
-              }
-            }
-          },
-          {
-            "id": 92022,
-            "type": "athlete",
-            "uid": "s:40~l:46~a:6475",
-            "guid": "3411530a-7ab7-e8dc-e4f1-65d59a559520",
-            "description": "Klay Thompson",
-            "sportId": 46,
-            "athleteId": 6475,
-            "athlete": {
-              "id": 6475,
-              "description": "Klay Thompson",
-              "links": {
-                "mobile": {
-                  "athletes": {
-                    "href": "https://www.espn.com/nba/player/_/id/6475/klay-thompson"
-                  }
-                },
-                "web": {
-                  "athletes": {
-                    "href": "https://www.espn.com/nba/player/_/id/6475/klay-thompson"
-                  }
-                }
-              }
-            }
-          },
-          {
-            "id": 492167,
-            "type": "athlete",
-            "uid": "s:40~l:46~a:4397886",
-            "guid": "b8c70b37-f923-a84c-aeac-9399422ee1ef",
-            "description": "Charles Bassey",
-            "sportId": 46,
-            "athleteId": 4397886,
-            "athlete": {
-              "id": 4397886,
-              "description": "Charles Bassey",
-              "links": {
-                "mobile": {
-                  "athletes": {
-                    "href": "https://www.espn.com/nba/player/_/id/4397886/charles-bassey"
-                  }
-                },
-                "web": {
-                  "athletes": {
-                    "href": "https://www.espn.com/nba/player/_/id/4397886/charles-bassey"
-                  }
-                }
-              }
-            }
-          },
-          {
-            "id": 384271,
-            "type": "athlete",
-            "uid": "s:40~l:46~a:3907498",
-            "guid": "0ce4527c-004a-f0c1-5aa5-7b1935e84067",
-            "description": "Matisse Thybulle",
-            "sportId": 46,
-            "athleteId": 3907498,
-            "athlete": {
-              "id": 3907498,
-              "description": "Matisse Thybulle",
-              "links": {
-                "mobile": {
-                  "athletes": {
-                    "href": "https://www.espn.com/nba/player/_/id/3907498/matisse-thybulle"
-                  }
-                },
-                "web": {
-                  "athletes": {
-                    "href": "https://www.espn.com/nba/player/_/id/3907498/matisse-thybulle"
-                  }
-                }
-              }
-            }
-          },
-          {
-            "id": 492489,
-            "type": "athlete",
-            "uid": "s:40~l:46~a:4432194",
-            "guid": "ca2f4b35-a2bc-3bbe-a229-a11f5e326a9f",
-            "description": "Day'Ron Sharpe",
-            "sportId": 46,
-            "athleteId": 4432194,
-            "athlete": {
-              "id": 4432194,
-              "description": "Day'Ron Sharpe",
-              "links": {
-                "mobile": {
-                  "athletes": {
-                    "href": "https://www.espn.com/nba/player/_/id/4432194/dayron-sharpe"
-                  }
-                },
-                "web": {
-                  "athletes": {
-                    "href": "https://www.espn.com/nba/player/_/id/4432194/dayron-sharpe"
-                  }
-                }
-              }
-            }
-          },
-          {
-            "id": 106453,
-            "type": "athlete",
-            "uid": "s:40~l:46~a:6606",
-            "guid": "c6bdd0b0-2176-2089-9b41-1ca3540f64f4",
-            "description": "Damian Lillard",
-            "sportId": 46,
-            "athleteId": 6606,
-            "athlete": {
-              "id": 6606,
-              "description": "Damian Lillard",
-              "links": {
-                "mobile": {
-                  "athletes": {
-                    "href": "https://www.espn.com/nba/player/_/id/6606/damian-lillard"
-                  }
-                },
-                "web": {
-                  "athletes": {
-                    "href": "https://www.espn.com/nba/player/_/id/6606/damian-lillard"
-                  }
-                }
-              }
-            }
-          },
-          {
-            "id": 511924,
-            "type": "athlete",
-            "uid": "s:40~l:46~a:4900671",
-            "guid": "285f12aa-a4c8-3166-8e04-02cf7cb09e49",
-            "description": "Ajay Mitchell",
-            "sportId": 46,
-            "athleteId": 4900671,
-            "athlete": {
-              "id": 4900671,
-              "description": "Ajay Mitchell",
-              "links": {
-                "mobile": {
-                  "athletes": {
-                    "href": "https://www.espn.com/nba/player/_/id/4900671/ajay-mitchell"
-                  }
-                },
-                "web": {
-                  "athletes": {
-                    "href": "https://www.espn.com/nba/player/_/id/4900671/ajay-mitchell"
-                  }
-                }
-              }
-            }
-          },
-          {
-            "id": 696329,
+            "id": 698422,
             "type": "contributor",
-            "guid": "3f11566d-84dd-32d0-bbee-412555e5795f",
-            "description": "Bobby Marks",
-            "slug": "bobby-marks",
+            "guid": "1d8ecf87-0581-33b4-9cad-7e7d488956ab",
+            "description": "Dave McMenamin",
+            "slug": "dave-mcmenamin",
             "contributor": {
-              "id": 3961,
-              "description": "Bobby Marks"
+              "id": 1836,
+              "description": "Dave McMenamin"
+            }
+          },
+          {
+            "id": 696331,
+            "type": "contributor",
+            "guid": "f8df9378-b793-3dc0-92f3-5ca6b2e22104",
+            "description": "Kris Rhim",
+            "slug": "kris-rhim",
+            "contributor": {
+              "id": 3957,
+              "description": "Kris Rhim"
             }
           }
         ],
-        "byline": "Bobby Marks",
+        "byline": "Dave McMenamin and Kris Rhim",
         "links": {
           "api": {
             "self": {
-              "href": "https://content.core.api.espn.com/v1/sports/news/50851057"
+              "href": "https://content.core.api.espn.com/v1/sports/news/50859833"
             }
           },
           "app": {
             "sportscenter": {
-              "href": "sportscenter://x-callback-url/showStory?uid=50851057"
+              "href": "sportscenter://x-callback-url/showStory?uid=50859833"
             }
           },
           "mobile": {
-            "href": "http://m.espn.go.com/nba/story?storyId=50851057"
+            "href": "http://m.espn.go.com/nba/story?storyId=50859833"
           },
           "web": {
-            "href": "https://www.espn.com/nba/story/_/id/50851057/lebron-luka-klay-all-value-team"
+            "href": "https://www.espn.com/nba/story/_/id/50859833/why-philly-embraced-lebron-how-compares-la"
+          }
+        },
+        "premium": false
+      },
+      {
+        "id": 50865327,
+        "nowId": "1-50865327",
+        "contentKey": "50865327-1-22-1",
+        "dataSourceIdentifier": "5168136e08477",
+        "type": "Preview",
+        "headline": "Los Angeles faces Golden State, aims to break home losing streak",
+        "description": "Golden State Warriors (15-14, 10th in the Western Conference) vs. Los Angeles Clippers (5-23, 14th in the Western Conference)",
+        "lastModified": "2026-12-23T07:43:36Z",
+        "published": "2026-12-23T07:43:36Z",
+        "images": [
+          {
+            "type": "stitcher",
+            "name": "espn.applewatch.awayhome.1",
+            "url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910186.png?templateId=espn.applewatch.awayhome.1"
+          },
+          {
+            "type": "stitcher",
+            "name": "espn.applewatch.homeaway.1",
+            "url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910186.png?templateId=espn.applewatch.homeaway.1"
+          },
+          {
+            "type": "stitcher",
+            "name": "espn.all.awayhome.16x9.1",
+            "ratio": "16x9",
+            "height": 173,
+            "width": 308,
+            "url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910186.png?templateId=espn.all.awayhome.16x9.1"
+          },
+          {
+            "type": "stitcher",
+            "name": "espn.all.homeaway.16x9.1",
+            "ratio": "16x9",
+            "height": 173,
+            "width": 308,
+            "url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910186.png?templateId=espn.all.homeaway.16x9.1"
+          },
+          {
+            "type": "stitcher",
+            "name": "espn.all.awayhome.1x1.1",
+            "ratio": "1x1",
+            "height": 308,
+            "width": 308,
+            "url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910186.png?templateId=espn.all.awayhome.1x1.1"
+          },
+          {
+            "type": "stitcher",
+            "name": "espn.all.homeaway.1x1.1",
+            "ratio": "1x1",
+            "height": 308,
+            "width": 308,
+            "url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910186.png?templateId=espn.all.homeaway.1x1.1"
+          },
+          {
+            "type": "stitcher",
+            "name": "espn.all.awayhome.5x2.1",
+            "ratio": "5x2",
+            "height": 124,
+            "width": 308,
+            "url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910186.png?templateId=espn.all.awayhome.5x2.1"
+          },
+          {
+            "type": "stitcher",
+            "name": "espn.all.homeaway.5x2.1",
+            "ratio": "5x2",
+            "height": 124,
+            "width": 308,
+            "url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910186.png?templateId=espn.all.homeaway.5x2.1"
+          },
+          {
+            "type": "stitcher",
+            "name": "espn.all.awayhome.16x9.2",
+            "ratio": "16x9",
+            "height": 353,
+            "width": 628,
+            "url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910186.png?templateId=espn.all.awayhome.16x9.2"
+          },
+          {
+            "type": "stitcher",
+            "name": "espn.all.homeaway.16x9.2",
+            "ratio": "16x9",
+            "height": 353,
+            "width": 628,
+            "url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910186.png?templateId=espn.all.homeaway.16x9.2"
+          },
+          {
+            "type": "stitcher",
+            "name": "espn.all.awayhome.5x2.2",
+            "ratio": "5x2",
+            "height": 251,
+            "width": 628,
+            "url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910186.png?templateId=espn.all.awayhome.5x2.2"
+          },
+          {
+            "type": "stitcher",
+            "name": "espn.all.homeaway.5x2.2",
+            "ratio": "5x2",
+            "height": 251,
+            "width": 628,
+            "url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910186.png?templateId=espn.all.homeaway.5x2.2"
+          }
+        ],
+        "categories": [
+          {
+            "id": 9577,
+            "type": "league",
+            "uid": "s:40~l:46",
+            "guid": "7b3729c9-7f69-308a-bf8a-ee15a6aba154",
+            "description": "NBA",
+            "sportId": 46,
+            "leagueId": 46,
+            "league": {
+              "id": 46,
+              "description": "NBA",
+              "abbreviation": "NBA",
+              "links": {
+                "mobile": {
+                  "leagues": {
+                    "href": "https://www.espn.com/nba/"
+                  }
+                },
+                "web": {
+                  "leagues": {
+                    "href": "https://www.espn.com/nba/"
+                  }
+                }
+              }
+            }
+          },
+          {
+            "id": 154798,
+            "type": "team",
+            "uid": "s:40~l:46~t:12",
+            "guid": "083a58a6-b849-3501-e67b-059290d12295",
+            "description": "LA Clippers",
+            "sportId": 46,
+            "teamId": 12,
+            "team": {
+              "id": 12,
+              "description": "LA Clippers",
+              "abbreviation": "LAC",
+              "shortDisplayName": "Clippers",
+              "links": {
+                "mobile": {
+                  "teams": {
+                    "href": "https://www.espn.com/nba/team/_/name/lac/la-clippers"
+                  }
+                },
+                "web": {
+                  "teams": {
+                    "href": "https://www.espn.com/nba/team/_/name/lac/la-clippers"
+                  }
+                }
+              }
+            }
+          },
+          {
+            "id": 4600,
+            "type": "team",
+            "uid": "s:40~l:46~t:9",
+            "guid": "77a8546f-24bf-a333-8161-bf9f75396c49",
+            "description": "Golden State Warriors",
+            "sportId": 46,
+            "teamId": 9,
+            "team": {
+              "id": 9,
+              "description": "Golden State Warriors",
+              "abbreviation": "GS",
+              "shortDisplayName": "Warriors",
+              "links": {
+                "mobile": {
+                  "teams": {
+                    "href": "https://www.espn.com/nba/team/_/name/gs/golden-state-warriors"
+                  }
+                },
+                "web": {
+                  "teams": {
+                    "href": "https://www.espn.com/nba/team/_/name/gs/golden-state-warriors"
+                  }
+                }
+              }
+            }
+          },
+          {
+            "type": "event",
+            "uid": "s:40~l:46~e:401910186",
+            "guid": "97c76710-a06e-38a6-b98b-d7838a78ca90",
+            "description": "Golden State Warriors @ LA Clippers",
+            "eventId": 401910186,
+            "event": {
+              "id": 401910186,
+              "sport": "basketball",
+              "league": "nba",
+              "description": "Golden State Warriors @ LA Clippers"
+            }
+          }
+        ],
+        "links": {
+          "api": {
+            "self": {
+              "href": "https://content.core.api.espn.com/v1/sports/news/50865327"
+            }
+          },
+          "app": {
+            "sportscenter": {
+              "href": "sportscenter://x-callback-url/showStory?uid=50865327"
+            }
+          },
+          "mobile": {
+            "href": "http://m.espn.go.com/nba/story?storyId=50865327"
+          },
+          "web": {
+            "href": "http://www.espn.com/nba/preview?gameId=401910186"
+          }
+        },
+        "premium": false
+      },
+      {
+        "id": 50865326,
+        "nowId": "1-50865326",
+        "contentKey": "50865326-1-22-1",
+        "dataSourceIdentifier": "85f6402226b6f",
+        "type": "Preview",
+        "headline": "Flagg, Mavericks take on the Kings",
+        "description": "Dallas Mavericks (17-11, sixth in the Western Conference) vs. Sacramento Kings (4-24, 15th in the Western Conference)",
+        "lastModified": "2026-12-23T07:43:35Z",
+        "published": "2026-12-23T07:43:35Z",
+        "images": [
+          {
+            "type": "stitcher",
+            "name": "espn.applewatch.awayhome.1",
+            "url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910185.png?templateId=espn.applewatch.awayhome.1"
+          },
+          {
+            "type": "stitcher",
+            "name": "espn.applewatch.homeaway.1",
+            "url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910185.png?templateId=espn.applewatch.homeaway.1"
+          },
+          {
+            "type": "stitcher",
+            "name": "espn.all.awayhome.16x9.1",
+            "ratio": "16x9",
+            "height": 173,
+            "width": 308,
+            "url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910185.png?templateId=espn.all.awayhome.16x9.1"
+          },
+          {
+            "type": "stitcher",
+            "name": "espn.all.homeaway.16x9.1",
+            "ratio": "16x9",
+            "height": 173,
+            "width": 308,
+            "url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910185.png?templateId=espn.all.homeaway.16x9.1"
+          },
+          {
+            "type": "stitcher",
+            "name": "espn.all.awayhome.1x1.1",
+            "ratio": "1x1",
+            "height": 308,
+            "width": 308,
+            "url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910185.png?templateId=espn.all.awayhome.1x1.1"
+          },
+          {
+            "type": "stitcher",
+            "name": "espn.all.homeaway.1x1.1",
+            "ratio": "1x1",
+            "height": 308,
+            "width": 308,
+            "url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910185.png?templateId=espn.all.homeaway.1x1.1"
+          },
+          {
+            "type": "stitcher",
+            "name": "espn.all.awayhome.5x2.1",
+            "ratio": "5x2",
+            "height": 124,
+            "width": 308,
+            "url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910185.png?templateId=espn.all.awayhome.5x2.1"
+          },
+          {
+            "type": "stitcher",
+            "name": "espn.all.homeaway.5x2.1",
+            "ratio": "5x2",
+            "height": 124,
+            "width": 308,
+            "url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910185.png?templateId=espn.all.homeaway.5x2.1"
+          },
+          {
+            "type": "stitcher",
+            "name": "espn.all.awayhome.16x9.2",
+            "ratio": "16x9",
+            "height": 353,
+            "width": 628,
+            "url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910185.png?templateId=espn.all.awayhome.16x9.2"
+          },
+          {
+            "type": "stitcher",
+            "name": "espn.all.homeaway.16x9.2",
+            "ratio": "16x9",
+            "height": 353,
+            "width": 628,
+            "url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910185.png?templateId=espn.all.homeaway.16x9.2"
+          },
+          {
+            "type": "stitcher",
+            "name": "espn.all.awayhome.5x2.2",
+            "ratio": "5x2",
+            "height": 251,
+            "width": 628,
+            "url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910185.png?templateId=espn.all.awayhome.5x2.2"
+          },
+          {
+            "type": "stitcher",
+            "name": "espn.all.homeaway.5x2.2",
+            "ratio": "5x2",
+            "height": 251,
+            "width": 628,
+            "url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910185.png?templateId=espn.all.homeaway.5x2.2"
+          }
+        ],
+        "categories": [
+          {
+            "id": 9577,
+            "type": "league",
+            "uid": "s:40~l:46",
+            "guid": "7b3729c9-7f69-308a-bf8a-ee15a6aba154",
+            "description": "NBA",
+            "sportId": 46,
+            "leagueId": 46,
+            "league": {
+              "id": 46,
+              "description": "NBA",
+              "abbreviation": "NBA",
+              "links": {
+                "mobile": {
+                  "leagues": {
+                    "href": "https://www.espn.com/nba/"
+                  }
+                },
+                "web": {
+                  "leagues": {
+                    "href": "https://www.espn.com/nba/"
+                  }
+                }
+              }
+            }
+          },
+          {
+            "id": 4676,
+            "type": "team",
+            "uid": "s:40~l:46~t:23",
+            "guid": "e266c4ea-9af3-1bd8-06fb-fd608fd30e26",
+            "description": "Sacramento Kings",
+            "sportId": 46,
+            "teamId": 23,
+            "team": {
+              "id": 23,
+              "description": "Sacramento Kings",
+              "abbreviation": "SAC",
+              "shortDisplayName": "Kings",
+              "links": {
+                "mobile": {
+                  "teams": {
+                    "href": "https://www.espn.com/nba/team/_/name/sac/sacramento-kings"
+                  }
+                },
+                "web": {
+                  "teams": {
+                    "href": "https://www.espn.com/nba/team/_/name/sac/sacramento-kings"
+                  }
+                }
+              }
+            }
+          },
+          {
+            "id": 4485,
+            "type": "team",
+            "uid": "s:40~l:46~t:6",
+            "guid": "f00d1f4e-4ce6-d581-466c-5b52531cf7ad",
+            "description": "Dallas Mavericks",
+            "sportId": 46,
+            "teamId": 6,
+            "team": {
+              "id": 6,
+              "description": "Dallas Mavericks",
+              "abbreviation": "DAL",
+              "shortDisplayName": "Mavericks",
+              "links": {
+                "mobile": {
+                  "teams": {
+                    "href": "https://www.espn.com/nba/team/_/name/dal/dallas-mavericks"
+                  }
+                },
+                "web": {
+                  "teams": {
+                    "href": "https://www.espn.com/nba/team/_/name/dal/dallas-mavericks"
+                  }
+                }
+              }
+            }
+          },
+          {
+            "type": "event",
+            "uid": "s:40~l:46~e:401910185",
+            "guid": "6d2d41a4-b93a-3731-ae50-5c2877349b7e",
+            "description": "Dallas Mavericks @ Sacramento Kings",
+            "eventId": 401910185,
+            "event": {
+              "id": 401910185,
+              "sport": "basketball",
+              "league": "nba",
+              "description": "Dallas Mavericks @ Sacramento Kings"
+            }
+          }
+        ],
+        "links": {
+          "api": {
+            "self": {
+              "href": "https://content.core.api.espn.com/v1/sports/news/50865326"
+            }
+          },
+          "app": {
+            "sportscenter": {
+              "href": "sportscenter://x-callback-url/showStory?uid=50865326"
+            }
+          },
+          "mobile": {
+            "href": "http://m.espn.go.com/nba/story?storyId=50865326"
+          },
+          "web": {
+            "href": "http://www.espn.com/nba/preview?gameId=401910185"
           }
         },
         "premium": false
       }
     ]
-  },
-  "header": {
-    "id": "401910139",
-    "uid": "s:40~l:46~e:401910139",
-    "season": {
-      "year": 2027,
-      "current": true,
-      "type": 2
-    },
-    "timeValid": true,
-    "competitions": [
-      {
-        "id": "401910139",
-        "uid": "s:40~l:46~e:401910139~c:401910139",
-        "date": "2026-12-19T00:00Z",
-        "neutralSite": false,
-        "conferenceCompetition": false,
-        "boxscoreAvailable": true,
-        "commentaryAvailable": false,
-        "liveAvailable": false,
-        "shotChartAvailable": true,
-        "timeoutsAvailable": true,
-        "possessionArrowAvailable": false,
-        "onWatchESPN": false,
-        "recent": false,
-        "wallclockAvailable": true,
-        "boxscoreSource": "full",
-        "playByPlaySource": "full",
-        "competitors": [
-          {
-            "id": "28",
-            "uid": "s:40~l:46~t:28",
-            "order": 0,
-            "homeAway": "home",
-            "winner": true,
-            "team": {
-              "id": "28",
-              "guid": "5a9c33b8-63fd-ff34-a833-925fe89320a6",
-              "uid": "s:40~l:46~t:28",
-              "location": "Toronto",
-              "name": "Raptors",
-              "abbreviation": "TOR",
-              "displayName": "Toronto Raptors",
-              "color": "d91244",
-              "alternateColor": "000000",
-              "logos": [
-                {
-                  "href": "https://a.espncdn.com/i/teamlogos/nba/500/tor.png",
-                  "width": 500,
-                  "height": 500,
-                  "alt": "",
-                  "rel": [
-                    "full",
-                    "default"
-                  ],
-                  "lastUpdated": "2024-06-25T21:17Z"
-                },
-                {
-                  "href": "https://a.espncdn.com/i/teamlogos/nba/500-dark/tor.png",
-                  "width": 500,
-                  "height": 500,
-                  "alt": "",
-                  "rel": [
-                    "full",
-                    "dark"
-                  ],
-                  "lastUpdated": "2025-01-21T22:35Z"
-                },
-                {
-                  "href": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/tor.png",
-                  "width": 500,
-                  "height": 500,
-                  "alt": "",
-                  "rel": [
-                    "full",
-                    "scoreboard"
-                  ],
-                  "lastUpdated": "2024-06-25T21:18Z"
-                },
-                {
-                  "href": "https://a.espncdn.com/i/teamlogos/nba/500-dark/scoreboard/tor.png",
-                  "width": 500,
-                  "height": 500,
-                  "alt": "",
-                  "rel": [
-                    "full",
-                    "scoreboard",
-                    "dark"
-                  ],
-                  "lastUpdated": "2025-01-22T15:28Z"
-                },
-                {
-                  "href": "https://a.espncdn.com/guid/5a9c33b8-63fd-ff34-a833-925fe89320a6/logos/primary_logo_on_white_color.png",
-                  "width": 4096,
-                  "height": 4096,
-                  "alt": "",
-                  "rel": [
-                    "full",
-                    "primary_logo_on_white_color"
-                  ],
-                  "lastUpdated": "2026-07-22T20:23Z"
-                },
-                {
-                  "href": "https://a.espncdn.com/guid/5a9c33b8-63fd-ff34-a833-925fe89320a6/logos/primary_logo_on_black_color.png",
-                  "width": 4096,
-                  "height": 4096,
-                  "alt": "",
-                  "rel": [
-                    "full",
-                    "primary_logo_on_black_color"
-                  ],
-                  "lastUpdated": "2026-07-22T20:23Z"
-                },
-                {
-                  "href": "https://a.espncdn.com/guid/5a9c33b8-63fd-ff34-a833-925fe89320a6/logos/primary_logo_on_primary_color.png",
-                  "width": 4096,
-                  "height": 4096,
-                  "alt": "",
-                  "rel": [
-                    "full",
-                    "primary_logo_on_primary_color"
-                  ],
-                  "lastUpdated": "2026-07-22T20:23Z"
-                },
-                {
-                  "href": "https://a.espncdn.com/guid/5a9c33b8-63fd-ff34-a833-925fe89320a6/logos/primary_logo_on_secondary_color.png",
-                  "width": 4096,
-                  "height": 4096,
-                  "alt": "",
-                  "rel": [
-                    "full",
-                    "primary_logo_on_secondary_color"
-                  ],
-                  "lastUpdated": "2026-07-22T20:23Z"
-                },
-                {
-                  "href": "https://a.espncdn.com/guid/5a9c33b8-63fd-ff34-a833-925fe89320a6/logos/primary_logo_black.png",
-                  "width": 4096,
-                  "height": 4096,
-                  "alt": "",
-                  "rel": [
-                    "full",
-                    "primary_logo_black"
-                  ],
-                  "lastUpdated": "2026-07-22T20:23Z"
-                },
-                {
-                  "href": "https://a.espncdn.com/guid/5a9c33b8-63fd-ff34-a833-925fe89320a6/logos/primary_logo_white.png",
-                  "width": 4096,
-                  "height": 4096,
-                  "alt": "",
-                  "rel": [
-                    "full",
-                    "primary_logo_white"
-                  ],
-                  "lastUpdated": "2026-07-22T20:23Z"
-                },
-                {
-                  "href": "https://a.espncdn.com/guid/5a9c33b8-63fd-ff34-a833-925fe89320a6/logos/secondary_logo_on_white_color.png",
-                  "width": 4096,
-                  "height": 4096,
-                  "alt": "",
-                  "rel": [
-                    "full",
-                    "secondary_logo_on_white_color"
-                  ],
-                  "lastUpdated": "2026-07-22T20:23Z"
-                },
-                {
-                  "href": "https://a.espncdn.com/guid/5a9c33b8-63fd-ff34-a833-925fe89320a6/logos/secondary_logo_on_black_color.png",
-                  "width": 4096,
-                  "height": 4096,
-                  "alt": "",
-                  "rel": [
-                    "full",
-                    "secondary_logo_on_black_color"
-                  ],
-                  "lastUpdated": "2026-07-22T20:23Z"
-                },
-                {
-                  "href": "https://a.espncdn.com/guid/5a9c33b8-63fd-ff34-a833-925fe89320a6/logos/secondary_logo_on_primary_color.png",
-                  "width": 4096,
-                  "height": 4096,
-                  "alt": "",
-                  "rel": [
-                    "full",
-                    "secondary_logo_on_primary_color"
-                  ],
-                  "lastUpdated": "2026-07-22T20:23Z"
-                },
-                {
-                  "href": "https://a.espncdn.com/guid/5a9c33b8-63fd-ff34-a833-925fe89320a6/logos/secondary_logo_on_secondary_color.png",
-                  "width": 4096,
-                  "height": 4096,
-                  "alt": "",
-                  "rel": [
-                    "full",
-                    "secondary_logo_on_secondary_color"
-                  ],
-                  "lastUpdated": "2026-07-22T20:23Z"
-                },
-                {
-                  "href": "https://a.espncdn.com/guid/5a9c33b8-63fd-ff34-a833-925fe89320a6/logos/secondary_logo_black.png",
-                  "width": 4096,
-                  "height": 4096,
-                  "alt": "",
-                  "rel": [
-                    "full",
-                    "secondary_logo_black"
-                  ],
-                  "lastUpdated": "2026-07-22T20:23Z"
-                },
-                {
-                  "href": "https://a.espncdn.com/guid/5a9c33b8-63fd-ff34-a833-925fe89320a6/logos/secondary_logo_white.png",
-                  "width": 4096,
-                  "height": 4096,
-                  "alt": "",
-                  "rel": [
-                    "full",
-                    "secondary_logo_white"
-                  ],
-                  "lastUpdated": "2026-07-22T20:23Z"
-                }
-              ],
-              "links": [
-                {
-                  "rel": [
-                    "clubhouse",
-                    "desktop",
-                    "team"
-                  ],
-                  "href": "https://www.espn.com/nba/team/_/name/tor/toronto-raptors",
-                  "text": "Clubhouse"
-                }
-              ]
-            },
-            "score": "115",
-            "linescores": [
-              {
-                "displayValue": "33"
-              },
-              {
-                "displayValue": "21"
-              },
-              {
-                "displayValue": "32"
-              },
-              {
-                "displayValue": "29"
-              }
-            ],
-            "record": [
-              {
-                "type": "total",
-                "summary": "11-16",
-                "displayValue": "11-16"
-              },
-              {
-                "type": "home",
-                "summary": "6-8",
-                "displayValue": "6-8"
-              },
-              {
-                "type": "vsconf",
-                "summary": "0-0",
-                "displayValue": "0-0"
-              }
-            ],
-            "possession": false
-          },
-          {
-            "id": "9",
-            "uid": "s:40~l:46~t:9",
-            "order": 1,
-            "homeAway": "away",
-            "winner": false,
-            "team": {
-              "id": "9",
-              "guid": "77a8546f-24bf-a333-8161-bf9f75396c49",
-              "uid": "s:40~l:46~t:9",
-              "location": "Golden State",
-              "name": "Warriors",
-              "abbreviation": "GS",
-              "displayName": "Golden State Warriors",
-              "color": "fdb927",
-              "alternateColor": "1d428a",
-              "logos": [
-                {
-                  "href": "https://a.espncdn.com/i/teamlogos/nba/500/gs.png",
-                  "width": 500,
-                  "height": 500,
-                  "alt": "",
-                  "rel": [
-                    "full",
-                    "default"
-                  ],
-                  "lastUpdated": "2024-06-25T21:17Z"
-                },
-                {
-                  "href": "https://a.espncdn.com/i/teamlogos/nba/500-dark/gs.png",
-                  "width": 500,
-                  "height": 500,
-                  "alt": "",
-                  "rel": [
-                    "full",
-                    "dark"
-                  ],
-                  "lastUpdated": "2024-06-25T21:13Z"
-                },
-                {
-                  "href": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/gs.png",
-                  "width": 500,
-                  "height": 500,
-                  "alt": "",
-                  "rel": [
-                    "full",
-                    "scoreboard"
-                  ],
-                  "lastUpdated": "2024-06-25T21:18Z"
-                },
-                {
-                  "href": "https://a.espncdn.com/i/teamlogos/nba/500-dark/scoreboard/gs.png",
-                  "width": 500,
-                  "height": 500,
-                  "alt": "",
-                  "rel": [
-                    "full",
-                    "scoreboard",
-                    "dark"
-                  ],
-                  "lastUpdated": "2024-06-25T21:14Z"
-                },
-                {
-                  "href": "https://a.espncdn.com/guid/77a8546f-24bf-a333-8161-bf9f75396c49/logos/primary_logo_on_white_color.png",
-                  "width": 4096,
-                  "height": 4096,
-                  "alt": "",
-                  "rel": [
-                    "full",
-                    "primary_logo_on_white_color"
-                  ],
-                  "lastUpdated": "2026-07-22T20:23Z"
-                },
-                {
-                  "href": "https://a.espncdn.com/guid/77a8546f-24bf-a333-8161-bf9f75396c49/logos/primary_logo_on_black_color.png",
-                  "width": 4096,
-                  "height": 4096,
-                  "alt": "",
-                  "rel": [
-                    "full",
-                    "primary_logo_on_black_color"
-                  ],
-                  "lastUpdated": "2026-07-22T20:23Z"
-                },
-                {
-                  "href": "https://a.espncdn.com/guid/77a8546f-24bf-a333-8161-bf9f75396c49/logos/primary_logo_on_primary_color.png",
-                  "width": 4096,
-                  "height": 4096,
-                  "alt": "",
-                  "rel": [
-                    "full",
-                    "primary_logo_on_primary_color"
-                  ],
-                  "lastUpdated": "2026-07-22T20:23Z"
-                },
-                {
-                  "href": "https://a.espncdn.com/guid/77a8546f-24bf-a333-8161-bf9f75396c49/logos/primary_logo_on_secondary_color.png",
-                  "width": 4096,
-                  "height": 4096,
-                  "alt": "",
-                  "rel": [
-                    "full",
-                    "primary_logo_on_secondary_color"
-                  ],
-                  "lastUpdated": "2026-07-22T20:23Z"
-                },
-                {
-                  "href": "https://a.espncdn.com/guid/77a8546f-24bf-a333-8161-bf9f75396c49/logos/primary_logo_black.png",
-                  "width": 4096,
-                  "height": 4096,
-                  "alt": "",
-                  "rel": [
-                    "full",
-                    "primary_logo_black"
-                  ],
-                  "lastUpdated": "2026-07-22T20:23Z"
-                },
-                {
-                  "href": "https://a.espncdn.com/guid/77a8546f-24bf-a333-8161-bf9f75396c49/logos/primary_logo_white.png",
-                  "width": 4096,
-                  "height": 4096,
-                  "alt": "",
-                  "rel": [
-                    "full",
-                    "primary_logo_white"
-                  ],
-                  "lastUpdated": "2026-07-22T20:23Z"
-                },
-                {
-                  "href": "https://a.espncdn.com/guid/77a8546f-24bf-a333-8161-bf9f75396c49/logos/secondary_logo_on_white_color.png",
-                  "width": 4096,
-                  "height": 4096,
-                  "alt": "",
-                  "rel": [
-                    "full",
-                    "secondary_logo_on_white_color"
-                  ],
-                  "lastUpdated": "2026-07-22T20:23Z"
-                },
-                {
-                  "href": "https://a.espncdn.com/guid/77a8546f-24bf-a333-8161-bf9f75396c49/logos/secondary_logo_on_black_color.png",
-                  "width": 4096,
-                  "height": 4096,
-                  "alt": "",
-                  "rel": [
-                    "full",
-                    "secondary_logo_on_black_color"
-                  ],
-                  "lastUpdated": "2026-07-22T20:23Z"
-                },
-                {
-                  "href": "https://a.espncdn.com/guid/77a8546f-24bf-a333-8161-bf9f75396c49/logos/secondary_logo_on_primary_color.png",
-                  "width": 4096,
-                  "height": 4096,
-                  "alt": "",
-                  "rel": [
-                    "full",
-                    "secondary_logo_on_primary_color"
-                  ],
-                  "lastUpdated": "2026-07-22T20:23Z"
-                },
-                {
-                  "href": "https://a.espncdn.com/guid/77a8546f-24bf-a333-8161-bf9f75396c49/logos/secondary_logo_on_secondary_color.png",
-                  "width": 4096,
-                  "height": 4096,
-                  "alt": "",
-                  "rel": [
-                    "full",
-                    "secondary_logo_on_secondary_color"
-                  ],
-                  "lastUpdated": "2026-07-22T20:23Z"
-                },
-                {
-                  "href": "https://a.espncdn.com/guid/77a8546f-24bf-a333-8161-bf9f75396c49/logos/secondary_logo_black.png",
-                  "width": 4096,
-                  "height": 4096,
-                  "alt": "",
-                  "rel": [
-                    "full",
-                    "secondary_logo_black"
-                  ],
-                  "lastUpdated": "2026-07-22T20:23Z"
-                },
-                {
-                  "href": "https://a.espncdn.com/guid/77a8546f-24bf-a333-8161-bf9f75396c49/logos/secondary_logo_white.png",
-                  "width": 4096,
-                  "height": 4096,
-                  "alt": "",
-                  "rel": [
-                    "full",
-                    "secondary_logo_white"
-                  ],
-                  "lastUpdated": "2026-07-22T20:23Z"
-                }
-              ],
-              "links": [
-                {
-                  "rel": [
-                    "clubhouse",
-                    "desktop",
-                    "team"
-                  ],
-                  "href": "https://www.espn.com/nba/team/_/name/gs/golden-state-warriors",
-                  "text": "Clubhouse"
-                }
-              ]
-            },
-            "score": "112",
-            "linescores": [
-              {
-                "displayValue": "20"
-              },
-              {
-                "displayValue": "29"
-              },
-              {
-                "displayValue": "35"
-              },
-              {
-                "displayValue": "28"
-              }
-            ],
-            "record": [
-              {
-                "type": "total",
-                "summary": "14-13",
-                "displayValue": "14-13"
-              },
-              {
-                "type": "road",
-                "summary": "4-11",
-                "displayValue": "4-11"
-              },
-              {
-                "type": "vsconf",
-                "summary": "0-0",
-                "displayValue": "0-0"
-              }
-            ],
-            "possession": false
-          }
-        ],
-        "status": {
-          "type": {
-            "id": "3",
-            "name": "STATUS_FINAL",
-            "state": "post",
-            "completed": true,
-            "description": "Final",
-            "detail": "Final",
-            "shortDetail": "Final"
-          }
-        },
-        "broadcasts": [
-          {
-            "type": {
-              "id": "4",
-              "shortName": "Streaming"
-            },
-            "market": {
-              "id": "1",
-              "type": "National"
-            },
-            "media": {
-              "shortName": "Prime Video"
-            },
-            "lang": "en",
-            "region": "us",
-            "isNational": true
-          }
-        ],
-        "series": [
-          {
-            "type": "season",
-            "title": "Regular Season Series",
-            "description": "Regular Season Series",
-            "summary": "TOR leads series 1-0",
-            "completed": false,
-            "totalCompetitions": 2,
-            "competitors": [
-              {
-                "id": "28",
-                "uid": "s:40~l:46~t:28",
-                "wins": 1,
-                "ties": 0,
-                "team": {
-                  "$ref": "http://sports.core.api.espn.pvt/v2/sports/basketball/leagues/nba/seasons/2027/teams/28?lang=en&region=us"
-                }
-              },
-              {
-                "id": "9",
-                "uid": "s:40~l:46~t:9",
-                "wins": 0,
-                "ties": 0,
-                "team": {
-                  "$ref": "http://sports.core.api.espn.pvt/v2/sports/basketball/leagues/nba/seasons/2027/teams/9?lang=en&region=us"
-                }
-              }
-            ],
-            "events": [
-              {
-                "$ref": "http://sports.core.api.espn.pvt/v2/sports/basketball/leagues/nba/events/401910139?lang=en&region=us",
-                "id": "401910139"
-              },
-              {
-                "$ref": "http://sports.core.api.espn.pvt/v2/sports/basketball/leagues/nba/events/401910817?lang=en&region=us",
-                "id": "401910817"
-              }
-            ],
-            "startDate": "2026-12-19T00:00Z"
-          }
-        ],
-        "boxscoreMinutes": true
-      }
-    ],
-    "links": [
-      {
-        "rel": [
-          "summary",
-          "desktop",
-          "event"
-        ],
-        "href": "https://www.espn.com/nba/game/_/gameId/401910139/warriors-raptors",
-        "text": "Gamecast",
-        "shortText": "Summary",
-        "isExternal": false,
-        "isPremium": false
-      },
-      {
-        "rel": [
-          "recap",
-          "desktop",
-          "event"
-        ],
-        "href": "https://www.espn.com/nba/recap?gameId=401910139",
-        "text": "Recap",
-        "shortText": "Recap",
-        "isExternal": false,
-        "isPremium": false
-      },
-      {
-        "rel": [
-          "boxscore",
-          "desktop",
-          "event"
-        ],
-        "href": "https://www.espn.com/nba/boxscore/_/gameId/401910139",
-        "text": "Box Score",
-        "shortText": "Box Score",
-        "isExternal": false,
-        "isPremium": false
-      },
-      {
-        "rel": [
-          "pbp",
-          "desktop",
-          "event"
-        ],
-        "href": "https://www.espn.com/nba/playbyplay/_/gameId/401910139",
-        "text": "Play-by-Play",
-        "shortText": "Play-by-Play",
-        "isExternal": false,
-        "isPremium": false
-      },
-      {
-        "rel": [
-          "teamstats",
-          "desktop",
-          "event"
-        ],
-        "href": "https://www.espn.com/nba/matchup?gameId=401910139",
-        "text": "Team Stats",
-        "shortText": "Team Stats",
-        "isExternal": false,
-        "isPremium": false
-      },
-      {
-        "rel": [
-          "videos",
-          "desktop",
-          "event"
-        ],
-        "href": "https://www.espn.com/nba/video?gameId=401910139",
-        "text": "Videos",
-        "shortText": "Videos",
-        "isExternal": false,
-        "isPremium": false
-      }
-    ],
-    "league": {
-      "id": "46",
-      "uid": "s:40~l:46",
-      "name": "National Basketball Association",
-      "abbreviation": "NBA",
-      "shortName": "NBA",
-      "slug": "nba",
-      "isTournament": false,
-      "links": [
-        {
-          "rel": [
-            "index",
-            "desktop",
-            "league"
-          ],
-          "href": "https://www.espn.com/nba/",
-          "text": "Index"
-        },
-        {
-          "rel": [
-            "index",
-            "sportscenter",
-            "app",
-            "league"
-          ],
-          "href": "sportscenter://x-callback-url/showClubhouse?uid=s:40~l:46",
-          "text": "Index"
-        },
-        {
-          "rel": [
-            "schedule",
-            "desktop",
-            "league"
-          ],
-          "href": "https://www.espn.com/nba/schedule",
-          "text": "Schedule"
-        },
-        {
-          "rel": [
-            "schedule",
-            "sportscenter",
-            "app",
-            "league"
-          ],
-          "href": "sportscenter://x-callback-url/showClubhouse?uid=s:40~l:46&section=scores",
-          "text": "Schedule"
-        },
-        {
-          "rel": [
-            "standings",
-            "desktop",
-            "league"
-          ],
-          "href": "https://www.espn.com/nba/standings",
-          "text": "Standings"
-        },
-        {
-          "rel": [
-            "standings",
-            "sportscenter",
-            "app",
-            "league"
-          ],
-          "href": "sportscenter://x-callback-url/showClubhouse?uid=s:40~l:46&section=standings",
-          "text": "Standings"
-        },
-        {
-          "rel": [
-            "rankings",
-            "desktop",
-            "league"
-          ],
-          "href": "https://www.espn.com/nba/rankings",
-          "text": "Rankings"
-        },
-        {
-          "rel": [
-            "rankings",
-            "sportscenter",
-            "app",
-            "league"
-          ],
-          "href": "sportscenter://x-callback-url/showClubhouse?uid=s:40~l:46&section=rankings",
-          "text": "Rankings"
-        },
-        {
-          "rel": [
-            "scores",
-            "desktop",
-            "league"
-          ],
-          "href": "https://www.espn.com/nba/scoreboard",
-          "text": "Scores"
-        },
-        {
-          "rel": [
-            "scores",
-            "sportscenter",
-            "app",
-            "league"
-          ],
-          "href": "sportscenter://x-callback-url/showClubhouse?uid=s:40~l:46&section=scores",
-          "text": "Scores"
-        },
-        {
-          "rel": [
-            "stats",
-            "desktop",
-            "league"
-          ],
-          "href": "https://www.espn.com/nba/stats",
-          "text": "Stats"
-        },
-        {
-          "rel": [
-            "stats",
-            "sportscenter",
-            "app",
-            "league"
-          ],
-          "href": "sportscenter://x-callback-url/showClubhouse?uid=s:40~l:46&section=stats",
-          "text": "Stats"
-        },
-        {
-          "rel": [
-            "teams",
-            "desktop",
-            "league"
-          ],
-          "href": "https://www.espn.com/nba/teams",
-          "text": "Teams"
-        },
-        {
-          "rel": [
-            "athletes",
-            "desktop",
-            "league"
-          ],
-          "href": "https://www.espn.com/nba/players",
-          "text": "Players"
-        },
-        {
-          "rel": [
-            "injuries",
-            "desktop",
-            "league"
-          ],
-          "href": "https://www.espn.com/nba/injuries",
-          "text": "Injuries"
-        },
-        {
-          "rel": [
-            "odds",
-            "desktop",
-            "league"
-          ],
-          "href": "https://www.espn.com/nba/odds",
-          "text": "Odds"
-        },
-        {
-          "rel": [
-            "odds",
-            "sportscenter",
-            "app",
-            "league"
-          ],
-          "href": "sportscenter://x-callback-url/showClubhouse?uid=s:40~l:46&section=odds",
-          "text": "Odds"
-        },
-        {
-          "rel": [
-            "playoff-bracket",
-            "desktop",
-            "league"
-          ],
-          "href": "https://www.espn.com/nba/playoff-bracket",
-          "text": "Bracket"
-        },
-        {
-          "rel": [
-            "playoff-bracket",
-            "sportscenter",
-            "app",
-            "league"
-          ],
-          "href": "sportscenter://x-callback-url/showClubhouse?uid=s:40~l:46&section=bracket",
-          "text": "Bracket"
-        }
-      ],
-      "logos": [
-        {
-          "href": "https://a.espncdn.com/i/teamlogos/leagues/500/nba.png",
-          "rel": [
-            "full",
-            "default"
-          ]
-        },
-        {
-          "href": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500-dark/nba.png&w=500&h=500&transparent=true",
-          "rel": [
-            "full",
-            "dark"
-          ]
-        }
-      ]
-    }
   },
   "plays": [
     {
@@ -27981,6 +27255,871 @@
       }
     }
   ],
+  "header": {
+    "id": "401910139",
+    "uid": "s:40~l:46~e:401910139",
+    "season": {
+      "year": 2027,
+      "current": true,
+      "type": 2
+    },
+    "timeValid": true,
+    "competitions": [
+      {
+        "id": "401910139",
+        "uid": "s:40~l:46~e:401910139~c:401910139",
+        "date": "2026-12-19T00:00Z",
+        "neutralSite": false,
+        "conferenceCompetition": false,
+        "boxscoreAvailable": true,
+        "commentaryAvailable": false,
+        "liveAvailable": false,
+        "shotChartAvailable": true,
+        "timeoutsAvailable": true,
+        "possessionArrowAvailable": false,
+        "onWatchESPN": false,
+        "recent": false,
+        "wallclockAvailable": true,
+        "boxscoreSource": "full",
+        "playByPlaySource": "full",
+        "competitors": [
+          {
+            "id": "28",
+            "uid": "s:40~l:46~t:28",
+            "order": 0,
+            "homeAway": "home",
+            "winner": true,
+            "team": {
+              "id": "28",
+              "guid": "5a9c33b8-63fd-ff34-a833-925fe89320a6",
+              "uid": "s:40~l:46~t:28",
+              "location": "Toronto",
+              "name": "Raptors",
+              "abbreviation": "TOR",
+              "displayName": "Toronto Raptors",
+              "color": "d91244",
+              "alternateColor": "000000",
+              "logos": [
+                {
+                  "href": "https://a.espncdn.com/i/teamlogos/nba/500/tor.png",
+                  "width": 500,
+                  "height": 500,
+                  "alt": "",
+                  "rel": [
+                    "full",
+                    "default"
+                  ],
+                  "lastUpdated": "2024-06-25T21:17Z"
+                },
+                {
+                  "href": "https://a.espncdn.com/i/teamlogos/nba/500-dark/tor.png",
+                  "width": 500,
+                  "height": 500,
+                  "alt": "",
+                  "rel": [
+                    "full",
+                    "dark"
+                  ],
+                  "lastUpdated": "2025-01-21T22:35Z"
+                },
+                {
+                  "href": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/tor.png",
+                  "width": 500,
+                  "height": 500,
+                  "alt": "",
+                  "rel": [
+                    "full",
+                    "scoreboard"
+                  ],
+                  "lastUpdated": "2024-06-25T21:18Z"
+                },
+                {
+                  "href": "https://a.espncdn.com/i/teamlogos/nba/500-dark/scoreboard/tor.png",
+                  "width": 500,
+                  "height": 500,
+                  "alt": "",
+                  "rel": [
+                    "full",
+                    "scoreboard",
+                    "dark"
+                  ],
+                  "lastUpdated": "2025-01-22T15:28Z"
+                },
+                {
+                  "href": "https://a.espncdn.com/guid/5a9c33b8-63fd-ff34-a833-925fe89320a6/logos/primary_logo_on_white_color.png",
+                  "width": 4096,
+                  "height": 4096,
+                  "alt": "",
+                  "rel": [
+                    "full",
+                    "primary_logo_on_white_color"
+                  ],
+                  "lastUpdated": "2026-07-22T20:23Z"
+                },
+                {
+                  "href": "https://a.espncdn.com/guid/5a9c33b8-63fd-ff34-a833-925fe89320a6/logos/primary_logo_on_black_color.png",
+                  "width": 4096,
+                  "height": 4096,
+                  "alt": "",
+                  "rel": [
+                    "full",
+                    "primary_logo_on_black_color"
+                  ],
+                  "lastUpdated": "2026-07-22T20:23Z"
+                },
+                {
+                  "href": "https://a.espncdn.com/guid/5a9c33b8-63fd-ff34-a833-925fe89320a6/logos/primary_logo_on_primary_color.png",
+                  "width": 4096,
+                  "height": 4096,
+                  "alt": "",
+                  "rel": [
+                    "full",
+                    "primary_logo_on_primary_color"
+                  ],
+                  "lastUpdated": "2026-07-22T20:23Z"
+                },
+                {
+                  "href": "https://a.espncdn.com/guid/5a9c33b8-63fd-ff34-a833-925fe89320a6/logos/primary_logo_on_secondary_color.png",
+                  "width": 4096,
+                  "height": 4096,
+                  "alt": "",
+                  "rel": [
+                    "full",
+                    "primary_logo_on_secondary_color"
+                  ],
+                  "lastUpdated": "2026-07-22T20:23Z"
+                },
+                {
+                  "href": "https://a.espncdn.com/guid/5a9c33b8-63fd-ff34-a833-925fe89320a6/logos/primary_logo_black.png",
+                  "width": 4096,
+                  "height": 4096,
+                  "alt": "",
+                  "rel": [
+                    "full",
+                    "primary_logo_black"
+                  ],
+                  "lastUpdated": "2026-07-22T20:23Z"
+                },
+                {
+                  "href": "https://a.espncdn.com/guid/5a9c33b8-63fd-ff34-a833-925fe89320a6/logos/primary_logo_white.png",
+                  "width": 4096,
+                  "height": 4096,
+                  "alt": "",
+                  "rel": [
+                    "full",
+                    "primary_logo_white"
+                  ],
+                  "lastUpdated": "2026-07-22T20:23Z"
+                },
+                {
+                  "href": "https://a.espncdn.com/guid/5a9c33b8-63fd-ff34-a833-925fe89320a6/logos/secondary_logo_on_white_color.png",
+                  "width": 4096,
+                  "height": 4096,
+                  "alt": "",
+                  "rel": [
+                    "full",
+                    "secondary_logo_on_white_color"
+                  ],
+                  "lastUpdated": "2026-07-22T20:23Z"
+                },
+                {
+                  "href": "https://a.espncdn.com/guid/5a9c33b8-63fd-ff34-a833-925fe89320a6/logos/secondary_logo_on_black_color.png",
+                  "width": 4096,
+                  "height": 4096,
+                  "alt": "",
+                  "rel": [
+                    "full",
+                    "secondary_logo_on_black_color"
+                  ],
+                  "lastUpdated": "2026-07-22T20:23Z"
+                },
+                {
+                  "href": "https://a.espncdn.com/guid/5a9c33b8-63fd-ff34-a833-925fe89320a6/logos/secondary_logo_on_primary_color.png",
+                  "width": 4096,
+                  "height": 4096,
+                  "alt": "",
+                  "rel": [
+                    "full",
+                    "secondary_logo_on_primary_color"
+                  ],
+                  "lastUpdated": "2026-07-22T20:23Z"
+                },
+                {
+                  "href": "https://a.espncdn.com/guid/5a9c33b8-63fd-ff34-a833-925fe89320a6/logos/secondary_logo_on_secondary_color.png",
+                  "width": 4096,
+                  "height": 4096,
+                  "alt": "",
+                  "rel": [
+                    "full",
+                    "secondary_logo_on_secondary_color"
+                  ],
+                  "lastUpdated": "2026-07-22T20:23Z"
+                },
+                {
+                  "href": "https://a.espncdn.com/guid/5a9c33b8-63fd-ff34-a833-925fe89320a6/logos/secondary_logo_black.png",
+                  "width": 4096,
+                  "height": 4096,
+                  "alt": "",
+                  "rel": [
+                    "full",
+                    "secondary_logo_black"
+                  ],
+                  "lastUpdated": "2026-07-22T20:23Z"
+                },
+                {
+                  "href": "https://a.espncdn.com/guid/5a9c33b8-63fd-ff34-a833-925fe89320a6/logos/secondary_logo_white.png",
+                  "width": 4096,
+                  "height": 4096,
+                  "alt": "",
+                  "rel": [
+                    "full",
+                    "secondary_logo_white"
+                  ],
+                  "lastUpdated": "2026-07-22T20:23Z"
+                }
+              ],
+              "links": [
+                {
+                  "rel": [
+                    "clubhouse",
+                    "desktop",
+                    "team"
+                  ],
+                  "href": "https://www.espn.com/nba/team/_/name/tor/toronto-raptors",
+                  "text": "Clubhouse"
+                }
+              ]
+            },
+            "score": "115",
+            "linescores": [
+              {
+                "displayValue": "33"
+              },
+              {
+                "displayValue": "21"
+              },
+              {
+                "displayValue": "32"
+              },
+              {
+                "displayValue": "29"
+              }
+            ],
+            "record": [
+              {
+                "type": "total",
+                "summary": "11-16",
+                "displayValue": "11-16"
+              },
+              {
+                "type": "home",
+                "summary": "6-8",
+                "displayValue": "6-8"
+              },
+              {
+                "type": "vsconf",
+                "summary": "0-0",
+                "displayValue": "0-0"
+              }
+            ],
+            "possession": false
+          },
+          {
+            "id": "9",
+            "uid": "s:40~l:46~t:9",
+            "order": 1,
+            "homeAway": "away",
+            "winner": false,
+            "team": {
+              "id": "9",
+              "guid": "77a8546f-24bf-a333-8161-bf9f75396c49",
+              "uid": "s:40~l:46~t:9",
+              "location": "Golden State",
+              "name": "Warriors",
+              "abbreviation": "GS",
+              "displayName": "Golden State Warriors",
+              "color": "fdb927",
+              "alternateColor": "1d428a",
+              "logos": [
+                {
+                  "href": "https://a.espncdn.com/i/teamlogos/nba/500/gs.png",
+                  "width": 500,
+                  "height": 500,
+                  "alt": "",
+                  "rel": [
+                    "full",
+                    "default"
+                  ],
+                  "lastUpdated": "2024-06-25T21:17Z"
+                },
+                {
+                  "href": "https://a.espncdn.com/i/teamlogos/nba/500-dark/gs.png",
+                  "width": 500,
+                  "height": 500,
+                  "alt": "",
+                  "rel": [
+                    "full",
+                    "dark"
+                  ],
+                  "lastUpdated": "2024-06-25T21:13Z"
+                },
+                {
+                  "href": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/gs.png",
+                  "width": 500,
+                  "height": 500,
+                  "alt": "",
+                  "rel": [
+                    "full",
+                    "scoreboard"
+                  ],
+                  "lastUpdated": "2024-06-25T21:18Z"
+                },
+                {
+                  "href": "https://a.espncdn.com/i/teamlogos/nba/500-dark/scoreboard/gs.png",
+                  "width": 500,
+                  "height": 500,
+                  "alt": "",
+                  "rel": [
+                    "full",
+                    "scoreboard",
+                    "dark"
+                  ],
+                  "lastUpdated": "2024-06-25T21:14Z"
+                },
+                {
+                  "href": "https://a.espncdn.com/guid/77a8546f-24bf-a333-8161-bf9f75396c49/logos/primary_logo_on_white_color.png",
+                  "width": 4096,
+                  "height": 4096,
+                  "alt": "",
+                  "rel": [
+                    "full",
+                    "primary_logo_on_white_color"
+                  ],
+                  "lastUpdated": "2026-07-22T20:23Z"
+                },
+                {
+                  "href": "https://a.espncdn.com/guid/77a8546f-24bf-a333-8161-bf9f75396c49/logos/primary_logo_on_black_color.png",
+                  "width": 4096,
+                  "height": 4096,
+                  "alt": "",
+                  "rel": [
+                    "full",
+                    "primary_logo_on_black_color"
+                  ],
+                  "lastUpdated": "2026-07-22T20:23Z"
+                },
+                {
+                  "href": "https://a.espncdn.com/guid/77a8546f-24bf-a333-8161-bf9f75396c49/logos/primary_logo_on_primary_color.png",
+                  "width": 4096,
+                  "height": 4096,
+                  "alt": "",
+                  "rel": [
+                    "full",
+                    "primary_logo_on_primary_color"
+                  ],
+                  "lastUpdated": "2026-07-22T20:23Z"
+                },
+                {
+                  "href": "https://a.espncdn.com/guid/77a8546f-24bf-a333-8161-bf9f75396c49/logos/primary_logo_on_secondary_color.png",
+                  "width": 4096,
+                  "height": 4096,
+                  "alt": "",
+                  "rel": [
+                    "full",
+                    "primary_logo_on_secondary_color"
+                  ],
+                  "lastUpdated": "2026-07-22T20:23Z"
+                },
+                {
+                  "href": "https://a.espncdn.com/guid/77a8546f-24bf-a333-8161-bf9f75396c49/logos/primary_logo_black.png",
+                  "width": 4096,
+                  "height": 4096,
+                  "alt": "",
+                  "rel": [
+                    "full",
+                    "primary_logo_black"
+                  ],
+                  "lastUpdated": "2026-07-22T20:23Z"
+                },
+                {
+                  "href": "https://a.espncdn.com/guid/77a8546f-24bf-a333-8161-bf9f75396c49/logos/primary_logo_white.png",
+                  "width": 4096,
+                  "height": 4096,
+                  "alt": "",
+                  "rel": [
+                    "full",
+                    "primary_logo_white"
+                  ],
+                  "lastUpdated": "2026-07-22T20:23Z"
+                },
+                {
+                  "href": "https://a.espncdn.com/guid/77a8546f-24bf-a333-8161-bf9f75396c49/logos/secondary_logo_on_white_color.png",
+                  "width": 4096,
+                  "height": 4096,
+                  "alt": "",
+                  "rel": [
+                    "full",
+                    "secondary_logo_on_white_color"
+                  ],
+                  "lastUpdated": "2026-07-22T20:23Z"
+                },
+                {
+                  "href": "https://a.espncdn.com/guid/77a8546f-24bf-a333-8161-bf9f75396c49/logos/secondary_logo_on_black_color.png",
+                  "width": 4096,
+                  "height": 4096,
+                  "alt": "",
+                  "rel": [
+                    "full",
+                    "secondary_logo_on_black_color"
+                  ],
+                  "lastUpdated": "2026-07-22T20:23Z"
+                },
+                {
+                  "href": "https://a.espncdn.com/guid/77a8546f-24bf-a333-8161-bf9f75396c49/logos/secondary_logo_on_primary_color.png",
+                  "width": 4096,
+                  "height": 4096,
+                  "alt": "",
+                  "rel": [
+                    "full",
+                    "secondary_logo_on_primary_color"
+                  ],
+                  "lastUpdated": "2026-07-22T20:23Z"
+                },
+                {
+                  "href": "https://a.espncdn.com/guid/77a8546f-24bf-a333-8161-bf9f75396c49/logos/secondary_logo_on_secondary_color.png",
+                  "width": 4096,
+                  "height": 4096,
+                  "alt": "",
+                  "rel": [
+                    "full",
+                    "secondary_logo_on_secondary_color"
+                  ],
+                  "lastUpdated": "2026-07-22T20:23Z"
+                },
+                {
+                  "href": "https://a.espncdn.com/guid/77a8546f-24bf-a333-8161-bf9f75396c49/logos/secondary_logo_black.png",
+                  "width": 4096,
+                  "height": 4096,
+                  "alt": "",
+                  "rel": [
+                    "full",
+                    "secondary_logo_black"
+                  ],
+                  "lastUpdated": "2026-07-22T20:23Z"
+                },
+                {
+                  "href": "https://a.espncdn.com/guid/77a8546f-24bf-a333-8161-bf9f75396c49/logos/secondary_logo_white.png",
+                  "width": 4096,
+                  "height": 4096,
+                  "alt": "",
+                  "rel": [
+                    "full",
+                    "secondary_logo_white"
+                  ],
+                  "lastUpdated": "2026-07-22T20:23Z"
+                }
+              ],
+              "links": [
+                {
+                  "rel": [
+                    "clubhouse",
+                    "desktop",
+                    "team"
+                  ],
+                  "href": "https://www.espn.com/nba/team/_/name/gs/golden-state-warriors",
+                  "text": "Clubhouse"
+                }
+              ]
+            },
+            "score": "112",
+            "linescores": [
+              {
+                "displayValue": "20"
+              },
+              {
+                "displayValue": "29"
+              },
+              {
+                "displayValue": "35"
+              },
+              {
+                "displayValue": "28"
+              }
+            ],
+            "record": [
+              {
+                "type": "total",
+                "summary": "14-13",
+                "displayValue": "14-13"
+              },
+              {
+                "type": "road",
+                "summary": "4-11",
+                "displayValue": "4-11"
+              },
+              {
+                "type": "vsconf",
+                "summary": "0-0",
+                "displayValue": "0-0"
+              }
+            ],
+            "possession": false
+          }
+        ],
+        "status": {
+          "type": {
+            "id": "3",
+            "name": "STATUS_FINAL",
+            "state": "post",
+            "completed": true,
+            "description": "Final",
+            "detail": "Final",
+            "shortDetail": "Final"
+          }
+        },
+        "broadcasts": [
+          {
+            "type": {
+              "id": "4",
+              "shortName": "Streaming"
+            },
+            "market": {
+              "id": "1",
+              "type": "National"
+            },
+            "media": {
+              "shortName": "Prime Video"
+            },
+            "lang": "en",
+            "region": "us",
+            "isNational": true
+          }
+        ],
+        "series": [
+          {
+            "type": "season",
+            "title": "Regular Season Series",
+            "description": "Regular Season Series",
+            "summary": "TOR leads series 1-0",
+            "completed": false,
+            "totalCompetitions": 2,
+            "competitors": [
+              {
+                "id": "28",
+                "uid": "s:40~l:46~t:28",
+                "wins": 1,
+                "ties": 0,
+                "team": {
+                  "$ref": "http://sports.core.api.espn.pvt/v2/sports/basketball/leagues/nba/seasons/2027/teams/28?lang=en&region=us"
+                }
+              },
+              {
+                "id": "9",
+                "uid": "s:40~l:46~t:9",
+                "wins": 0,
+                "ties": 0,
+                "team": {
+                  "$ref": "http://sports.core.api.espn.pvt/v2/sports/basketball/leagues/nba/seasons/2027/teams/9?lang=en&region=us"
+                }
+              }
+            ],
+            "events": [
+              {
+                "$ref": "http://sports.core.api.espn.pvt/v2/sports/basketball/leagues/nba/events/401910139?lang=en&region=us",
+                "id": "401910139"
+              },
+              {
+                "$ref": "http://sports.core.api.espn.pvt/v2/sports/basketball/leagues/nba/events/401910817?lang=en&region=us",
+                "id": "401910817"
+              }
+            ],
+            "startDate": "2026-12-19T00:00Z"
+          }
+        ],
+        "boxscoreMinutes": true
+      }
+    ],
+    "links": [
+      {
+        "rel": [
+          "summary",
+          "desktop",
+          "event"
+        ],
+        "href": "https://www.espn.com/nba/game/_/gameId/401910139/warriors-raptors",
+        "text": "Gamecast",
+        "shortText": "Summary",
+        "isExternal": false,
+        "isPremium": false
+      },
+      {
+        "rel": [
+          "recap",
+          "desktop",
+          "event"
+        ],
+        "href": "https://www.espn.com/nba/recap?gameId=401910139",
+        "text": "Recap",
+        "shortText": "Recap",
+        "isExternal": false,
+        "isPremium": false
+      },
+      {
+        "rel": [
+          "boxscore",
+          "desktop",
+          "event"
+        ],
+        "href": "https://www.espn.com/nba/boxscore/_/gameId/401910139",
+        "text": "Box Score",
+        "shortText": "Box Score",
+        "isExternal": false,
+        "isPremium": false
+      },
+      {
+        "rel": [
+          "pbp",
+          "desktop",
+          "event"
+        ],
+        "href": "https://www.espn.com/nba/playbyplay/_/gameId/401910139",
+        "text": "Play-by-Play",
+        "shortText": "Play-by-Play",
+        "isExternal": false,
+        "isPremium": false
+      },
+      {
+        "rel": [
+          "teamstats",
+          "desktop",
+          "event"
+        ],
+        "href": "https://www.espn.com/nba/matchup?gameId=401910139",
+        "text": "Team Stats",
+        "shortText": "Team Stats",
+        "isExternal": false,
+        "isPremium": false
+      },
+      {
+        "rel": [
+          "videos",
+          "desktop",
+          "event"
+        ],
+        "href": "https://www.espn.com/nba/video?gameId=401910139",
+        "text": "Videos",
+        "shortText": "Videos",
+        "isExternal": false,
+        "isPremium": false
+      }
+    ],
+    "league": {
+      "id": "46",
+      "uid": "s:40~l:46",
+      "name": "National Basketball Association",
+      "abbreviation": "NBA",
+      "shortName": "NBA",
+      "slug": "nba",
+      "isTournament": false,
+      "links": [
+        {
+          "rel": [
+            "index",
+            "desktop",
+            "league"
+          ],
+          "href": "https://www.espn.com/nba/",
+          "text": "Index"
+        },
+        {
+          "rel": [
+            "index",
+            "sportscenter",
+            "app",
+            "league"
+          ],
+          "href": "sportscenter://x-callback-url/showClubhouse?uid=s:40~l:46",
+          "text": "Index"
+        },
+        {
+          "rel": [
+            "schedule",
+            "desktop",
+            "league"
+          ],
+          "href": "https://www.espn.com/nba/schedule",
+          "text": "Schedule"
+        },
+        {
+          "rel": [
+            "schedule",
+            "sportscenter",
+            "app",
+            "league"
+          ],
+          "href": "sportscenter://x-callback-url/showClubhouse?uid=s:40~l:46&section=scores",
+          "text": "Schedule"
+        },
+        {
+          "rel": [
+            "standings",
+            "desktop",
+            "league"
+          ],
+          "href": "https://www.espn.com/nba/standings",
+          "text": "Standings"
+        },
+        {
+          "rel": [
+            "standings",
+            "sportscenter",
+            "app",
+            "league"
+          ],
+          "href": "sportscenter://x-callback-url/showClubhouse?uid=s:40~l:46&section=standings",
+          "text": "Standings"
+        },
+        {
+          "rel": [
+            "rankings",
+            "desktop",
+            "league"
+          ],
+          "href": "https://www.espn.com/nba/rankings",
+          "text": "Rankings"
+        },
+        {
+          "rel": [
+            "rankings",
+            "sportscenter",
+            "app",
+            "league"
+          ],
+          "href": "sportscenter://x-callback-url/showClubhouse?uid=s:40~l:46&section=rankings",
+          "text": "Rankings"
+        },
+        {
+          "rel": [
+            "scores",
+            "desktop",
+            "league"
+          ],
+          "href": "https://www.espn.com/nba/scoreboard",
+          "text": "Scores"
+        },
+        {
+          "rel": [
+            "scores",
+            "sportscenter",
+            "app",
+            "league"
+          ],
+          "href": "sportscenter://x-callback-url/showClubhouse?uid=s:40~l:46&section=scores",
+          "text": "Scores"
+        },
+        {
+          "rel": [
+            "stats",
+            "desktop",
+            "league"
+          ],
+          "href": "https://www.espn.com/nba/stats",
+          "text": "Stats"
+        },
+        {
+          "rel": [
+            "stats",
+            "sportscenter",
+            "app",
+            "league"
+          ],
+          "href": "sportscenter://x-callback-url/showClubhouse?uid=s:40~l:46&section=stats",
+          "text": "Stats"
+        },
+        {
+          "rel": [
+            "teams",
+            "desktop",
+            "league"
+          ],
+          "href": "https://www.espn.com/nba/teams",
+          "text": "Teams"
+        },
+        {
+          "rel": [
+            "athletes",
+            "desktop",
+            "league"
+          ],
+          "href": "https://www.espn.com/nba/players",
+          "text": "Players"
+        },
+        {
+          "rel": [
+            "injuries",
+            "desktop",
+            "league"
+          ],
+          "href": "https://www.espn.com/nba/injuries",
+          "text": "Injuries"
+        },
+        {
+          "rel": [
+            "odds",
+            "desktop",
+            "league"
+          ],
+          "href": "https://www.espn.com/nba/odds",
+          "text": "Odds"
+        },
+        {
+          "rel": [
+            "odds",
+            "sportscenter",
+            "app",
+            "league"
+          ],
+          "href": "sportscenter://x-callback-url/showClubhouse?uid=s:40~l:46&section=odds",
+          "text": "Odds"
+        },
+        {
+          "rel": [
+            "playoff-bracket",
+            "desktop",
+            "league"
+          ],
+          "href": "https://www.espn.com/nba/playoff-bracket",
+          "text": "Bracket"
+        },
+        {
+          "rel": [
+            "playoff-bracket",
+            "sportscenter",
+            "app",
+            "league"
+          ],
+          "href": "sportscenter://x-callback-url/showClubhouse?uid=s:40~l:46&section=bracket",
+          "text": "Bracket"
+        }
+      ],
+      "logos": [
+        {
+          "href": "https://a.espncdn.com/i/teamlogos/leagues/500/nba.png",
+          "rel": [
+            "full",
+            "default"
+          ]
+        },
+        {
+          "href": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500-dark/nba.png&w=500&h=500&transparent=true",
+          "rel": [
+            "full",
+            "dark"
+          ]
+        }
+      ]
+    }
+  },
   "wallclockAvailable": true,
   "winprobability": [
     {
@@ -30560,8 +30699,8 @@
                   "description": "Games Back",
                   "abbreviation": "GB",
                   "type": "gamesbehind",
-                  "value": 7.5,
-                  "displayValue": "7.5"
+                  "value": 8.0,
+                  "displayValue": "8"
                 },
                 {
                   "name": "losses",
@@ -30570,8 +30709,8 @@
                   "description": "Losses",
                   "abbreviation": "L",
                   "type": "losses",
-                  "value": 13.0,
-                  "displayValue": "13"
+                  "value": 14.0,
+                  "displayValue": "14"
                 },
                 {
                   "name": "streak",
@@ -30580,8 +30719,8 @@
                   "description": "Current Streak",
                   "abbreviation": "STRK",
                   "type": "streak",
-                  "value": 1.0,
-                  "displayValue": "W1"
+                  "value": -1.0,
+                  "displayValue": "L1"
                 },
                 {
                   "name": "winPercent",
@@ -30590,8 +30729,8 @@
                   "description": "Winning Percentage",
                   "abbreviation": "PCT",
                   "type": "winpercent",
-                  "value": 0.53571427,
-                  "displayValue": ".536"
+                  "value": 0.51724136,
+                  "displayValue": ".517"
                 },
                 {
                   "name": "wins",
@@ -31151,8 +31290,8 @@
                   "description": "Games Back",
                   "abbreviation": "GB",
                   "type": "gamesbehind",
-                  "value": 8.5,
-                  "displayValue": "8.5"
+                  "value": 9.0,
+                  "displayValue": "9"
                 },
                 {
                   "name": "losses",
@@ -31161,8 +31300,8 @@
                   "description": "Losses",
                   "abbreviation": "L",
                   "type": "losses",
-                  "value": 16.0,
-                  "displayValue": "16"
+                  "value": 17.0,
+                  "displayValue": "17"
                 },
                 {
                   "name": "streak",
@@ -31171,8 +31310,8 @@
                   "description": "Current Streak",
                   "abbreviation": "STRK",
                   "type": "streak",
-                  "value": 2.0,
-                  "displayValue": "W2"
+                  "value": -1.0,
+                  "displayValue": "L1"
                 },
                 {
                   "name": "winPercent",
@@ -31181,8 +31320,8 @@
                   "description": "Winning Percentage",
                   "abbreviation": "PCT",
                   "type": "winpercent",
-                  "value": 0.42857143,
-                  "displayValue": ".429"
+                  "value": 0.41379312,
+                  "displayValue": ".414"
                 },
                 {
                   "name": "wins",
